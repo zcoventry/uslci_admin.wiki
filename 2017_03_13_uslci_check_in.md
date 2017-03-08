@@ -24,9 +24,12 @@
   * What will be our requirements for "linked" data?  We still need to figure this out.
 
 ## Overview of USLCI repos
-* [uslci_mgmt][mgmt]
-* [uslci_aip][aip]
-* [uslic_curation][curation]
+* Repos
+  * [uslci_mgmt][mgmt]
+  * [uslci_aip][aip]
+  * [uslic_curation][curation]
+* **We should probably make BC the repo owner to avoid broken links in the Wiki.**  
+    `https://github.nrel.gov/zcoventr/uslci_aip`
 
 ## Set BC up with openLCA V1.5.0
 
