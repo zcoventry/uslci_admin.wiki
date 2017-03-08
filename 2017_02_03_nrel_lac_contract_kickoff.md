@@ -1,7 +1,6 @@
 2017/02/03 | 1530 hrs | NREL
 
-# Soft kick-off for NREL/LAC Group contract
-Contract began on 2017/02/03
+This is the soft kick-off for the NREL-LAC Group contract which began on 2017/02/03.
 
 ## Meeting Recap
 
