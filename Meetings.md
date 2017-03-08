@@ -1,8 +1,16 @@
-This page contains a record of meetings for the U.S. Life Cycle Inventory Database.  
+This page contains a record of meetings related to the development and/or maintenance of the U.S. Life Cycle Inventory Database.  Meetings are listed below in descending order by date.  
 
+## Record of meetings
 [[2017_03_13_uslci_check_in]]  
 [[2017_03_06_nrel_nal_conversation]]  
 [[2017_02_27_uslci_check_in]]  
 [[2017_02_22_uslci_check_in]]  
 [[2017_02_13_uslci_check_in]]  
 [[2017_02_03_nrel_lac_contract_kickoff]]  
+
+## How to create a new meeting page
+There are at least two ways to create a new meeting page.  The easiest way is to:
+* Click `Edit Page`
+* Add a new meeting to the list above.  Follow the naming convention shown below and enclose the meeting in double square brackets
+    `[[YYYY_MM_DD_short_descritive_title]]`
+* Click `Preview` 
