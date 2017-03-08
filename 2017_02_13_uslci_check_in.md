@@ -1,7 +1,5 @@
 2017/02/13 | 1500 hrs | NREL
 
-# USLCI check-in
-
 ## Recap
 
 ### Action Items
