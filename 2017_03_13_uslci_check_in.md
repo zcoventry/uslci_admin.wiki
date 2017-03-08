@@ -1,16 +1,5 @@
 2017/03/13 | 1400 hrs MT| NREL
 
-## Recap
-
-### Action Items
-*
-
-### Key Points
-*
-
-### Supplementary files
-* 
-
 ## People
 * NREL: Birdie Carpenter
 * LAC Group: Zac Coventry
@@ -34,8 +23,17 @@
   * Force them to meet metadata conventions
   * What will be our requirements for "linked" data?  We still need to figure this out.
 
+## Overview of USLCI repos
+* [uslci_mgmt][mgmt]
+* [uslci_aip][aip]
+* [uslic_curation][curation]
+
 ## Set BC up with openLCA V1.5.0
 
 ## Kodak Data
 
 ## Industrial Minerals Assoc. CaCO3 Data
+
+[aip]: https://github.nrel.gov/zcoventr/uslci_aip
+[curation]: https://github.nrel.gov/zcoventr/uslci_curation
+[mgmt]: https://github.nrel.gov/zcoventr/uslci_mgmt
