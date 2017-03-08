@@ -23,6 +23,8 @@
   * Force them to meet metadata conventions
   * What will be our requirements for "linked" data?  We still need to figure this out.
 
+## Advantages and trade-offs with git-style version control
+
 ## Overview of USLCI repos
 * Repos
   * [uslci_mgmt][mgmt]
