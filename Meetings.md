@@ -17,8 +17,12 @@ There are at least two ways to create a new meeting page.  The easiest way is to
 * If you don't like what you see, click `Write` to edit the page again
 * If you like what you see, add a [good Edit Message][edit_message] that:
   * Begins with a capital letter
-  * Is less than 50 characters
-  * Is in the imperative mood (e.g., `Add description of a good commit message')
-  * Explains what and w
+  * Is less than 150 characters (preferably less than 50 characters)
+  * Is in the imperative mood
+  * Explains *what* changes were made and *why* they were made
+  
+  **Example**  
+  `Explain how to add a wiki page as a help to new users`
+* Click `Save Page`
 
 [edit_message]: https://chris.beams.io/posts/git-commit/
