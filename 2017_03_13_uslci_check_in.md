@@ -1,5 +1,14 @@
 2017/03/13 | 1400 hrs MT| NREL
 
+## Meeting recap
+
+### Action Items
+* (ZC) Make BC the owner of the repos to avoid broken links in the Wiki.
+* (ZC) Calculate a rough mass balance and then follow-up with Roy
+
+### Key discussion and decisions
+* Concern over how much old data (e.g. previous versions) to keep
+
 ## People
 * NREL: Birdie Carpenter
 * LAC Group: Zac Coventry
@@ -7,13 +16,13 @@
 ## Recap:[[3/6 meeting between NREL & NAL | 2017_03_06_nrel_nal_conversation]]
 * Review of our expectations for the Federal Data Commons
 
-## Set BC up with openLCA V1.5.0
+## Set BC up with openLCA v1.5.0
 
 ## [Contract Task Update][contract_task]
-* Does incomplete/non-forming data really need to be put in a separate database?  What about adding the ability to filter based on data completeness
-  * E.g. Thee are many datasets which only calculate GHGs.  We could have a filter to select data that only calculated GHGs or we could have a warning that this dataset only calculates GHGs.
+(BC) Does incomplete/non-conforming data really need to be put in a separate database (i.e., openEI)?  What about adding the ability to filter based on data completeness?  For example, many datasets only consider GHGs.  These could be put into the USLC and users could be warned that *"This dataset only considers GHGs and is not a complete LCA"*.  Then, we could have filters so that users could filter out (or in) datasets based on their completeness (e.g., GHGs only).
 
 ### [Deliverables calendar][deliverables]
+Deliverable 1 (Task 4.1) is due on March 31.
 
 #### Task 4.1 Alignment of USLCI with LCA Commons
 * Deliverable 1: USLCI/Federal LCA Commons management document -- DRAFT
@@ -27,10 +36,11 @@
     * [uslic_curation][curation]
   * Discussion
     * Advantages and trade-offs with git-style version control
+      ** BC understands that managing data in Git is more complicated, but it seems like this is the direction that several of her projects are taking.
     * **We should probably make BC the repo owner to avoid broken links in the Wiki.**  
     `https://github.nrel.gov/zcoventr/uslci_aip`
 
-* Feedback: Concern over how much *old* data (e.g. previous versions) to keep.
+* Feedback: **Concern over how much *old* data (e.g. previous versions) to keep.**
 
 #### Task 4.2 Develop a data development and submitted guidance document
 This is a WIP, but is not a priority until Deliverable 1 is completed
@@ -45,9 +55,11 @@ This is a WIP, but is not a priority until Deliverable 1 is completed
 
 ### Review Notes: Requesting BC's Input
 * Data completeness: Update mass balance language
+  * **ZC will calculate a rough mass balance and then follow-up with Roy**
 * (Input) *CUTOFF municipal solid waste landfill, operation - US*: Is landfill operation typically reported on a mass basis?
+  * (BC) Yes, this seems to be a reasonable unit for landill ops.
 * (Output) *Scanner, i940 desktop - GLO*: Recommend change to "Item".  It seems more reasonable to think of scanners in terms of discrete units as opposed to a mass basis.
-  * Infrastructure: Is based on the percent of the plant used for an item.
+  * E.g., Infrastructure process: Is based on the percent of the plant used for an item.
 
 ## Industrial Minerals Assoc. CaCO3 Data
 Friday (3/17) meeting
