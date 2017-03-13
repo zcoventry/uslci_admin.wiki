@@ -17,7 +17,8 @@ This is the soft kick-off for the NREL-LAC Group contract which began on 2017/02
   * The NREL deliverable timeline will need to be adjusted based on USDA contract (WIP)
 
 ### Supplementary Files
-  * [20170203_nrel_lac_kickoff.pdf][https://app.box.com/s/muyhp6rckvoobs031x0vs2t5ga96c5a7]
+* [20170203_nrel_lac_kickoff.pdf](https://app.box.com/s/muyhp6rckvoobs031x0vs2t5ga96c5a7])
+* [20170207_nrel_deliverables_calendar.docx](https://app.box.com/s/glm446l3caom09u1agj6gd0vxw5mprv5)
 
 ## People
 * NREL: Birdie Carpenter
