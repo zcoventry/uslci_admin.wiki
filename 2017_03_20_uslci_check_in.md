@@ -1,14 +1,5 @@
 2017/03/20 | 1400 hrs MT| NREL
 
-## Meeting recap
-
-### Action Items
-* (ZC) Make BC the owner of the repos to avoid broken links in the Wiki.
-* (ZC) Calculate a rough mass balance and then follow-up with Roy
-
-### Key discussion and decisions
-* Concern over how much old data (e.g. previous versions) to keep
-
 ## People
 * NREL: Birdie Carpenter
 * LAC Group: Zac Coventry
