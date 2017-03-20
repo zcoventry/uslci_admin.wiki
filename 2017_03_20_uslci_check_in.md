@@ -17,7 +17,7 @@
 * How will this be submitted?
   * [SoW Section VI][deliverables]: Deliverables
 
-## Kodak Data - test change
+## Kodak Data
 * Received all 5 unit processes
 * Time crunch.  Roy wants to publish at the end of the quarter. 
 
