@@ -1,5 +1,5 @@
 ## Popular links
-[[Home]]  
+**[[Home]]**  
 [[External communication]]  
 [[Meetings]]  
 [[Project management]]  
