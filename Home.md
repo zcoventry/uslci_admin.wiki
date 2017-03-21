@@ -3,11 +3,11 @@ This wiki contains documentation in support of the [*U.S. Life Cycle Inventory D
 
 | Module Name | Function |
 |:-----------:|:---------|
+| [[External communication]] | Contains non-volatile versions of supporting content (i.e. excluding LCI data) published on the USLCI website |
 | [[Meetings]] | Contains a record of all meetings related to the USLCI's development and management |
 | [[Project management]] | Explains how the USLCI is managed from a non-technical perspective
-| [[External communication]] | Contains non-volatile versions of supporting content (i.e. excluding LCI data) published on the USLCI website |
 | [[Repos]] | Explains the role of each of the three repositories (repos) used to develop and maintain the USLCI |
-|[[USLCI-MS Overview]] | Describes the USLCI-MS' purpose and architecture|
+| [[USLCI-MS Overview]] | Describes the USLCI-MS' purpose and architecture|
 | [[User guidance]] | Technical documentation related to how the USL
 
 ## Links
