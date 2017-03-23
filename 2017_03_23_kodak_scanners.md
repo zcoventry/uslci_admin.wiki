@@ -1,6 +1,6 @@
 2017/03/23 | 1600 hrs MT | NREL
 
-The purpose of this meeting is to resolve a two issues related to the Kodaks scanner unit processes (N=6) submitted by Roy Wood.
+The purpose of this meeting is to resolve two issues related to the Kodaks scanner unit processes (N=6) submitted by Roy Wood.
 
 ## People
 * NREL: Birdie Carpenter
