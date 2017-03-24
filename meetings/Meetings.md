@@ -1,6 +1,7 @@
 This page contains a record of meetings related to the development and/or maintenance of the U.S. Life Cycle Inventory Database.  Meetings are listed below in descending order by date.  At the bottom of this page is a description of `How to create a new meeting page`.
 
 ## Record of meetings
+[[2017_03_27_uslci_check_in]]   
 [[2017_03_27_kodak_scanners]]  
 [[2017_03_23_kodak_scanners]]  
 [[2017_03_20_uslci_check_in]]  
