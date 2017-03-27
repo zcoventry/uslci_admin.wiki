@@ -2,6 +2,11 @@
 
 The purpose of this meeting is to tie up loose ends for the Kodak Alaris scanner unit processes (N=6) submitted by Roy Wood.
 
+## Action
+* If/how I will local copy of the entire USLCI
+** Linking.  Pulling new data into local database
+* Kodak data ready to publish if/when Roy Wood approves the final version.
+
 ## People
 * Kodak Alaris: Roy Wood (independent consultant)
 * NREL: Zac Coventry (contractor)
