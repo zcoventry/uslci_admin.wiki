@@ -4,6 +4,11 @@
 * NREL: Birdie Carpenter
 * LAC Group: Zac Coventry
 
+## Action
+* If/how I will local copy of the entire USLCI
+** Linking.  Pulling new data into local database
+* Kodak data ready to publish if/when Roy Wood approves the final version
+
 ## Troubleshoot .zolca import on BC's machine
 
 ## Task 4.1, [Deliverable][deliverable] 1: USLCI/Federal LCA Commons management document -- DRAFT
