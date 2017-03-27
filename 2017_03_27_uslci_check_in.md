@@ -10,7 +10,15 @@
 Due on March 31  --> May we bump the deadline until 4/14?
 
 ## Kodak Data
-Review revised metadata
+
+### Revised fields from last week
+* General information / Description
+* Modeling and validation / Data treatment
+* Modeling and validation / Sampling procedure: Only BOUNDARY CONDITIONS have changed
+* Modeling and validation / Data set other evaluation
+* Sources: Added sources for Wood
+
+### Publication plan
 
 ## Industrial Minerals Assoc. CaCO3 Data
 * [No discussion]
