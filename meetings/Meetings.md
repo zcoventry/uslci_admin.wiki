@@ -5,10 +5,14 @@ This page contains a record of meetings related to the development and/or mainte
 [[2017_03_27_kodak_scanners]]  
 [[2017_03_23_kodak_scanners]]  
 [[2017_03_20_uslci_check_in]]  
+[[2017_03_17_ima_calcium_carbonate]]  
 [[2017_03_13_uslci_check_in]]  
+[[2017_03_13_kodak_scanner]]
+[[2017_03_09_kodak_scanner]]  
 [[2017_03_06_nrel_nal_conversation]]  
 [[2017_02_27_uslci_check_in]]  
 [[2017_02_22_uslci_check_in]]  
+[[2017_02_15_ima_calcium_carbonate]]  
 [[2017_02_13_uslci_check_in]]  
 [[2017_02_03_nrel_lac_contract_kickoff]]  
 
@@ -24,7 +28,7 @@ There are at least two ways to create a new meeting page.  The easiest way is to
   * Is less than 150 characters (preferably less than 50 characters)
   * Is in the imperative mood
   * Explains *what* changes were made and *why* they were made
-  
+
   **Example**  
   `Explain how to add a wiki page as a help to new users`
 * Click `Save Page`
