@@ -7,7 +7,7 @@ This page contains a record of meetings related to the development and/or mainte
 [[2017_03_20_uslci_check_in]]  
 [[2017_03_17_ima_calcium_carbonate]]  
 [[2017_03_13_uslci_check_in]]  
-[[2017_03_13_kodak_scanner]]
+[[2017_03_13_kodak_scanner]]  
 [[2017_03_09_kodak_scanner]]  
 [[2017_03_06_nrel_nal_conversation]]  
 [[2017_02_27_uslci_check_in]]  
