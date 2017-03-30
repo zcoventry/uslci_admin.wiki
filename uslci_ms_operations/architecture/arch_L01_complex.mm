@@ -1,8 +1,8 @@
 graph LR;
     L01(USLCI-Management System<br/>Landing Page);
     L02_aip(Archive Information<br/>Package);
+    L02_review(Data Review);
     L02_mgmt(Management);
-    L02_review(Review);
     L02_uslci(USLCI Versions);
     L03_data_rec(01_data_received);
     L03_data_pub(02_data_published);
@@ -22,8 +22,8 @@ graph LR;
     L03_uslci_ignore(GitIgnore);
 
     L01 --> L02_aip;
-    L01 --> L02_mgmt;
     L01 --> L02_review;
+    L01 --> L02_mgmt;
     L01 --> L02_uslci;
     L02_aip --> L03_data_rec;
     L02_aip --> L03_data_pub;
