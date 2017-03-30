@@ -1,6 +1,5 @@
-&copy; 2017 [National Renewable Energy Laboratory | Strategic Energy Analysis Center][seac]  
-
-![NREL logo][nrel_logo]  
+<img src="https://github.nrel.gov/acarpent/uslci_mgmt/blob/master/images/nrel_logo.png" width="250">          
+&copy; 2017 [National Renewable Energy Laboratory][nrel_home]  
 
 [nrel_logo]: https://github.nrel.gov/acarpent/uslci_mgmt/blob/master/images/nrel_logo.png
-[seac]: http://www.nrel.gov/analysis/
+[nrel_home]: http://www.nrel.gov
