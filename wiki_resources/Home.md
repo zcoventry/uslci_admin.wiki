@@ -1,6 +1,6 @@
 Welcome to to the **U.S. Life Cycle Inventory Database Management System** (USLCI-MS).  The USLCI-MS is a system for managing the [U.S. Life Cycle Inventory Database][uslci] (USLCI) using open-source software and data curation best practices.
 
-This wiki is the main source of documentation for **data curators** working to edit and publish data on the [USLCI][uslci] and **system administrators** managing the USLCI-MS.  If this is your first time visiting the wiki, we recommend starting with the [Quick Start Guide][bad_link].
+This wiki is the main source of documentation for **data curators** working to edit and publish data on the [USLCI][uslci] and **system administrators** managing the USLCI-MS.  If this is your first time visiting the wiki, we recommend starting with the [[Quick Start Guide]].
 
 ## Quick Navigation
 | [[Quick Start Guide]] | [[Administration Guide]] | [[Curation<br/>Guide]] | [[Technical<br/>Documentation]] |
