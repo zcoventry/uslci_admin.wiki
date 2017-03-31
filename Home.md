@@ -3,15 +3,10 @@ Welcome to to the **U.S. Life Cycle Inventory Database Management System** (USLC
 This wiki is the main source of documentation for **data curators** working to edit and publish data on the USLCI and **system administrators** managing the USLCI-MS.  If this is your first time visiting the wiki, we recommend starting with the [Quick Start Guide][bad_link].
 
 ## Quick Navigation
-| About USLCI-MS | Administration Guide | Curation Guide | Technical Documentation |
+| About the<br/>USLCI-MS | Administration Guide | Curation<br/>Guide | Technical<br/>Documentation |
 |:---:|:---:|:---:|:---:|
-
-<img src="https://github.nrel.gov/acarpent/uslci_mgmt/blob/master/images/nrel_logo.png" width="250">
-
-![Question Mark](https://github.nrel.gov/acarpent/uslci_mgmt/blob/master/images/open_iconic_svg/question-mark.svg)
-
-[question]: https://github.nrel.gov/acarpent/uslci_mgmt/blob/master/images/open_iconic_svg/question-mark.svg
-
+| <img src="https://github.nrel.gov/acarpent/uslci_mgmt/blob/master/images/help.png" width="25"> | <img src="https://github.nrel.gov/acarpent/uslci_mgmt/blob/master/images/tools.png" width="25"> | <img src="https://github.nrel.gov/acarpent/uslci_mgmt/blob/master/images/pencil.png" width="25"> | <img src="https://github.nrel.gov/acarpent/uslci_mgmt/blob/master/images/database.png" width="25"> |
+| Introducing the USLCI-MS -- Why it was built and what it does | A guide for managing the USLCI-MS | A step-by-step guide for curating data submitted to the [USLCI][uslci]. | Detailed technical documentation on the USLCI and its components |
 
 At a basic level, the USLCI-MS is comprised of a [landing page][mgmt], this wiki and four data repositories (repos): [Archive Information Package][aip]; [Data Review][review]; [Management][mgmt]; and [USLCI Versions][bad_link].
 
