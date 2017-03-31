@@ -6,6 +6,12 @@ This wiki is the main source of documentation for **data curators** working to e
 | About USLCI-MS | Administration Guide | Curation Guide | Technical Documentation |
 |:---:|:---:|:---:|:---:|
 
+<img src="https://github.nrel.gov/acarpent/uslci_mgmt/blob/master/images/nrel_logo.png" width="250">
+
+![Question Mark](https://github.nrel.gov/acarpent/uslci_mgmt/blob/master/images/open_iconic_svg/question-mark.svg)
+
+[question]: https://github.nrel.gov/acarpent/uslci_mgmt/blob/master/images/open_iconic_svg/question-mark.svg
+
 
 At a basic level, the USLCI-MS is comprised of a [landing page][mgmt], this wiki and four data repositories (repos): [Archive Information Package][aip]; [Data Review][review]; [Management][mgmt]; and [USLCI Versions][bad_link].
 
