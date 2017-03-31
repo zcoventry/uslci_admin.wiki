@@ -6,7 +6,7 @@ This wiki is the main source of documentation for **data curators** working to e
 | Administration | Curation | Resources |
 |:---:|:---:|:---:|:---:|
 | <img src="https://github.nrel.gov/acarpent/uslci_mgmt/blob/master/images/help.png" width="25"> | <img src="https://github.nrel.gov/acarpent/uslci_mgmt/blob/master/images/tools.png" width="25"> | <img src="https://github.nrel.gov/acarpent/uslci_mgmt/blob/master/images/pencil.png" width="25"> | <img src="https://github.nrel.gov/acarpent/uslci_mgmt/blob/master/images/database.png" width="25"> |
-| **[[Administration Guide]]**<br>A guide for managing the USLCI-MS | **[[Curation Guide]]**<br>A guide for curating data submitted to the [USLCI][uslci] | **[[USLCI-MS Resources]]**<br>Misc. resources related to the USLCI-MS |
+| **[[Administration Guide]]**<br>A guide for managing the USLCI-MS | **[[Curation Guide]]**<br>A guide for curating data submitted to the [USLCI][uslci] | **[[USLCI-MS Resources]]** |
 | **[Admin Repo][mgmt]**<br>Files supporting the management and development of the USLCI-MS | **[AIP Repo][aip]**<br>Non-volatile storage of data submitted and/or published on the [USLCI][uslci]<br><br>**[Data Review Repo][review]**<br>Temporary storage for data under active review<br><br>**[USLCI Version Rep][bad_link]**<br>Current and archived versions of the [USLCI][uslci] in a production-ready format ||
 
 ## Links
