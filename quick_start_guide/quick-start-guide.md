@@ -1,11 +1,11 @@
 The USLCI-Management System (USLCI-MS) is a system for managing the [U.S. Life Cycle Inventory Database][uslci] (USLCI) using open-source software and data curation best practices.  
 
 ## USLCI-MS Architecture
-The USLCI-MS is broken a wiki and four data repositories (repo):
+The USLCI-MS is comprised of a wiki and four data repositories:
 
 | [Wiki][wiki] | [Admin Repo][mgmt] | [AIP Repo][aip] | [Data Review Repo][review]  | [USLCI Version Repo][bad_link]
 |:---:|:---:|:---:|:---:|:--|
-| USLCI-MS documentation | Files related to the management and development of the USLCI-MS | Non-volatile storage of data submitted and/or published on the [USLCI][uslci] | Temporary storage for data under active review | Current and archived versions of the USLCI in a production-ready format |  
+| USLCI-MS documentation | Files supporting the management and development of the USLCI-MS | Non-volatile storage of data submitted and/or published on the [USLCI][uslci] | Temporary storage for data under active review | Current and archived versions of the [USLCI][uslci] in a production-ready format |  
 
 ## Links
 This section contains the URLs for the linked text in this page. These URLs are intentionally not rendered when this page is viewed as HTML.  To see the URLs, view this page as a text file or [Markdown][markdown] file.
