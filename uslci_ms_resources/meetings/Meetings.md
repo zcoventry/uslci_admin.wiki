@@ -2,7 +2,7 @@ This page contains a record of meetings related to the development and/or mainte
 
 ## Record of meetings
 [[2017_04_10_uslci_check_in]]   
-[[2017_04_05_delverable_1_review]]   
+[[2017_04_05_deliverable_1_review]]   
 [[2017_03_27_uslci_check_in]]   
 [[2017_03_27_kodak_scanners]]  
 [[2017_03_23_kodak_scanners]]  
