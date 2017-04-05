@@ -1,9 +1,9 @@
 graph LR;
     L01(USLCI-Management System<br/>Landing Page);
+    L02_admin(Admin);
     L02_aip(Archive Information<br/>Package);
     L02_review(Data Review);
-    L02_mgmt(Management);
-    L02_uslci(USLCI Versions);
+    L02_uslci(USLCI Version);
     L03_data_rec(01_data_received);
     L03_data_pub(02_data_published);
     L03_aip_readme(ReadMe);
@@ -21,20 +21,20 @@ graph LR;
     L03_uslci_readme(ReadMe);
     L03_uslci_ignore(GitIgnore);
 
+    L01 --> L02_admin;
     L01 --> L02_aip;
     L01 --> L02_review;
-    L01 --> L02_mgmt;
     L01 --> L02_uslci;
     L02_aip --> L03_data_rec;
     L02_aip --> L03_data_pub;
     L02_aip --> L03_aip_readme;
     L02_aip --> L03_aip_ignore;
-    L02_mgmt --> L03_external_comm;
-    L02_mgmt --> L03_images;
-    L02_mgmt --> L03_wiki;
-    L02_mgmt --> L03_templates;
-    L02_mgmt --> L03_mgmt_readme;
-    L02_mgmt --> L03_mgmt_ignore;
+    L02_admin --> L03_external_comm;
+    L02_admin --> L03_images;
+    L02_admin --> L03_wiki;
+    L02_admin --> L03_templates;
+    L02_admin --> L03_mgmt_readme;
+    L02_admin --> L03_mgmt_ignore;
     L02_review --> L03_submission;
     L02_review --> L03_review_readme;
     L02_review --> L03_review_ignore;
@@ -52,4 +52,4 @@ graph LR;
     class L03_aip_readme,L03_aip_ignore,L03_mgmt_readme,L03_mgmt_ignore,L03_review_readme,L03_review_ignore,L03_uslci_readme,L03_uslci_ignore,L03_version file
     class L01 head
     class L03_wiki wiki
-    class L02_aip,L02_uslci,L02_mgmt,L02_review repo
+    class L02_aip,L02_uslci,L02_admin,L02_review repo
