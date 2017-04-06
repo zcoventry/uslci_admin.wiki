@@ -19,9 +19,14 @@
 | 5 | LCA Data Review | As needed |
 | 6 | Federal Data Commons Coordination Report - DRAFT | 8/1 |
 | 7 | Federal Data Commons Coordination Report - DRAFT | 9/29 |
-
+  
+  
+  
 ### Deliverable 1: USLCI-MS Architecture
-![USLCI-Architecture](arch_L01_simple_lr.png)
+![USLCI-MS Architecture](https://github.nrel.gov/acarpent/uslci_mgmt/blob/master/images/arch/arch_L01_simple_lr.png)
+
+![Wiki Architecture](https://github.nrel.gov/acarpent/uslci_mgmt/blob/master/images/arch/arch_L03_wiki_lr.png)
+  
 
 ### Deliverable 2: USLCI-MS Content
 
