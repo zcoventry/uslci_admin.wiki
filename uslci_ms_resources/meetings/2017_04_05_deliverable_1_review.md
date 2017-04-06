@@ -21,6 +21,7 @@
 | 7 | Federal Data Commons Coordination Report - DRAFT | 9/29 |
 
 ### Deliverable 1: USLCI-MS Architecture
+![USLCI-Architecture](arch_L01_simple_lr.png)
 
 ### Deliverable 2: USLCI-MS Content
 
