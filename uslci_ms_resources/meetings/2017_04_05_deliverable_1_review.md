@@ -23,27 +23,20 @@
   
   
 ### Deliverable 1: USLCI-MS Architecture
-![USLCI-MS Architecture](https://github.nrel.gov/acarpent/uslci_mgmt/blob/master/images/arch/arch_L01_simple_lr.png)
+![USLCI-MS architecture](https://github.nrel.gov/acarpent/uslci_mgmt/blob/master/images/arch/arch_L01_simple_lr.png)
 
-![Wiki Architecture](https://github.nrel.gov/acarpent/uslci_mgmt/blob/master/images/arch/arch_L03_wiki_lr.png)
+![Wiki architecture](https://github.nrel.gov/acarpent/uslci_mgmt/blob/master/images/arch/arch_L03_wiki_lr.png)
   
 
 ### Deliverable 2: USLCI-MS Content
+![USLCI-MS Admin Guide](https://github.nrel.gov/acarpent/uslci_mgmt/blob/master/images/arch/arch_L04_admin_guide_lr.png)
 
-### Deliverable 3: Comparison of NAL Submission Guidelines
-
-### Deliverable 4: NREL Submission Guidelines
+### Deliverables 3, 4: NREL Submission Guidelines
+![USLCI-MS Curation Guide](https://github.nrel.gov/acarpent/uslci_mgmt/blob/master/images/arch/arch_L04_curation_guide_lr.png)
 
 ### Future work: USLCI Cleanup
 
 ## Discussion
-* 
-
-Task 4.1, [Deliverable][deliverable 1]: Briefing and discussion
-`USLCI/Federal LCA Commons management document -- DRAFT`
-### Home page
-* USLCI-MS architecture
-  * Deliverable
 
 ## Links
 This section holds the URLs for the linked text in this page.  To see the URLs, view this page as a text file.
