@@ -3,9 +3,9 @@
 * [Tagging][tag]  
 
 ## Wiki  
-* [Adding links][wiki_links]   
-* [Embed images and diagrams][wiki_diagrams]    
-* [Work on the wiki offline][wiki_offline]  
+* Page links
+  * [General introduction][wiki_links] 
+  * Links to anchors (The screenshot below is from merrihew's 9/21/2014 comment on [Intra-page wiki links to header anchors][wiki_anchors]
 
 ## Links
 This section contains the URLs for the linked text in this page. These URLs are intentionally not rendered when this page is viewed as HTML.  To see the URLs, view this page as a text file or [Markdown][markdown] file.
@@ -13,5 +13,6 @@ This section contains the URLs for the linked text in this page. These URLs are 
 [markdown]: https://daringfireball.net/projects/markdown/
 [tag]: https://git-scm.com/book/en/v2/Git-Basics-Tagging
 [wiki_diagrams]: https://github.com/jgraph/draw.io/wiki/Embed-Diagrams
+[wiki_anchors]: https://github.com/gollum/gollum/issues/587
 [wiki_links]: https://help.github.com/articles/adding-links-to-wikis/
 [wiki_offline]: https://github.nrel.gov/acarpent/uslci_mgmt/wiki
