@@ -1,4 +1,19 @@
-This page addresses the question, *What should be the policy for managing binary files related to the USLCI-MS?*  A policy for managing binary files must consider the following criteria: data security, workflow simplicity, and version control performance.
+This page provides the rationale behind the current convention for managing binary files related to the USLCI-MS.
+
+## Summary
+A policy for managing binary files related to a git repo should consider the following criteria: 
+* Data security (i.e. protection from theft and protection from accidental loss)
+* Workflow simplicity
+* Version control performance
+
+Bearing these criteria in mind, there are three basic options for managing binary files:
+1. Keep binary files outside of the repository
+2. Keep binary files inside of the repository
+3. Use [git-lfs][lfs] to manage the files
+
+Each of the three options bears significant trade offs which are briefly discussed below.  It is Zac Coventry's opinion that a combination of Options 1 and 2 best fits the USLCI-MS' use case.  Option 3 is not a viable option for the USLCI-MS because NREL's Enterprise GitHub version does not support [git-lfs][lfs]. See [Option 3](#Option 3) for details
+
+[Heading](Page#heading) 
 
 ## Problem statement
 At high-level, there are two options for storing binary files related to the USLCI-MS -- store them inside of the USLCI-MS' data repositories (repos) or store them somewhere else.  Unfortunately, both options are coupled with undesirable trade-offs related to the criteria referenced above.
@@ -33,7 +48,8 @@ The USLCI-MS needs a long-term policy for how binary files are stored.
 No other repos currently contain binaries. The policy for binary files is likely to change in the future
 
 
-## March 2017 Conversation with T.J. (Martin) Rowe 
+## Option 3
+* These notes were taken during a March 2017 phone conversation between Zac Coventry and T.J. (Martin) Rowe 
 * Contact info: TJ.Rowe@nrel.gov
   * The best day to meet with Martin is generally on Thursday
 * Martin administers NREL's Enterprise GitHub account
