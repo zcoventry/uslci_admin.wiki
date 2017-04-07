@@ -1,2 +1,2 @@
-[[Git Resources]]
-[[Glossary of Terms]]
+[[Git Resources]]  
+[[Glossary of Terms]]  
