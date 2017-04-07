@@ -11,7 +11,7 @@ Bearing these criteria in mind, there are three basic options for managing binar
 2. Keep binary files inside of the repository
 3. Use [git-lfs][lfs] to manage the files
 
-Each of the three options bears significant trade offs which are briefly discussed below.  It is Zac Coventry's opinion that a combination of Options 1 and 2 best fits the USLCI-MS' use case.  Option 3 is not a viable option for the USLCI-MS because NREL's Enterprise GitHub version does not support [git-lfs][lfs]. See [Option 3](#Option 3) for details
+Each of the three options bears significant trade offs which are briefly discussed below.  It is Zac Coventry's opinion that a combination of Options 1 and 2 best fits the USLCI-MS' use case.  Option 3 is not a viable option for the USLCI-MS because NREL's Enterprise GitHub version does not support [git-lfs][lfs]. See [Option 3](#option-3) for details
 
 [Heading](Page#heading) 
 
