@@ -1,0 +1,1 @@
+* Slack as a communication tool
