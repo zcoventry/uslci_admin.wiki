@@ -1,5 +1,5 @@
 Welcome to the USLCI-MS Administration Guide.
 
-[[Binary Files]]  
+[[File Conventions Guide]]  
 [[Data Curation Workflow]]  
 [[Project Overview]]
