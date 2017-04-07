@@ -12,6 +12,7 @@
 
 ### Deliverable 2 planning
 * Agile methodology
+* Review Milestones and issues
 * Weekly sprints
 
 ## Task 3
