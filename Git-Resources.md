@@ -1,3 +1,5 @@
+## [Markdown Cheat Sheet][cheat]
+
 ## Version Control  
 * [Commit history -- viewing][commit_view]  
 * [Tagging][tag]  
@@ -15,6 +17,7 @@
 
 ## Links
 This section contains the URLs for the linked text in this page. These URLs are intentionally not rendered when this page is viewed as HTML.  To see the URLs, view this page as a text file or [Markdown][markdown] file.
+[cheat]: https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 [commit_view]: https://git-scm.com/book/en/v2/Git-Basics-Viewing-the-Commit-History
 [markdown]: https://daringfireball.net/projects/markdown/
 [tag]: https://git-scm.com/book/en/v2/Git-Basics-Tagging
