@@ -7,8 +7,8 @@
 **[[Home]]**  
 [[Administration Guide]]  
 [[Curation Guide]]  
-[[USLCI-MS Resources]] 
-  
+[[USLCI-MS Resources]]
+
 ## Repo Links
 [Admin][mgmt]  
 [AIP][aip]  
