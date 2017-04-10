@@ -7,6 +7,9 @@ The bullets below were distilled from a 2017/03/27 email from ZC to CW, DJ, and 
 * SSC will then be responsible for using the publication-ready unit process as a guide for formatting the remaining UPs
 * ZC will be available to help if/when questions arise
 
+## Key discussion
+SCC (on behalf of IMA) wants to publish a total of 5 CaCo3 unit processes
+
 ## People
   * Sustainable Solutions Corporation
     * Cara Watson
