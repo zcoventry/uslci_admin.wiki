@@ -35,3 +35,4 @@ openLCA was easier to work with than sending XML files
 
 ## Links
 This section contains the URLs for the linked text in this page. These URLs are intentionally not rendered when this page is viewed as HTML.  To see the URLs, view this page as a text file or [Markdown][markdown] file.
+[markdown]: https://daringfireball.net/projects/markdown/
