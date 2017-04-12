@@ -1,4 +1,4 @@
-2017/03/227 | 0800 hrs MT | NREL
+2017/03/27 | 0800 hrs MT | NREL
 
 The purpose of this meeting is to tie up loose ends for the Kodak Alaris scanner unit processes (N=6) submitted by Roy Wood.
 
