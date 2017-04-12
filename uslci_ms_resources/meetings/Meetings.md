@@ -1,4 +1,4 @@
-This page contains a record of meetings related to the development and/or maintenance of the U.S. Life Cycle Inventory Database.  For a description of how to create a new meeting page, see [[How to create a new meeting page]].
+This page contains a record of meetings related to the [U.S. Life Cycle Inventory Database][uslci].  For a description of how to create a new meeting page, see [[How to create a new meeting page]].
 
 Meetings are listed below in descending order by date.  
 
@@ -20,3 +20,8 @@ Meetings are listed below in descending order by date.
 [[2017_02_15_ima_calcium_carbonate]]  
 [[2017_02_13_uslci_check_in]]  
 [[2017_02_03_nrel_lac_contract_kickoff]]  
+
+## Links
+This section contains the URLs for the linked text in this page. These URLs are intentionally not rendered when this page is viewed as HTML.  To see the URLs, view this page as a text file or [Markdown][markdown] file.
+[markdown]: https://daringfireball.net/projects/markdown/
+[uslci]: https://uslci.lcacommons.gov/
