@@ -6,6 +6,7 @@ This was a phone call to let Roy know that the Kodak data has been published and
 * Improvements to the Kodak Alaris Scanner processes for the FY17 Q3 USLCI release
   * Display fields that are currently not displayed: technology description; Review description; ??
   * Update Citation with publication URL from Kodak Alaris website
+* Impliment a formal feedback mechanism for data providers
 * RW is willing to review the USLCI workflow and submission guidance
 
 ## Kodak data is published
