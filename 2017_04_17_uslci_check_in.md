@@ -20,7 +20,7 @@ No items
 | 4.4 | 6 |  | Federal Data Commons Coordination Report - DRAFT | 8/1 | Not Started |
 | 4.4 | 7 |  | Federal Data Commons Coordination Report - DRAFT | 9/29 | Not Started |
 
-## Task 2
+## Task 4.1
 
 ### Rename repos
 * *[Curation][curation]* -> *Review*
@@ -29,14 +29,7 @@ No items
 ### Repo cleanup: Delete old local repos
 * ZC used the [BFG Repo-Cleaner][bfg] to “rewrite git history” to remove binary files from a repo
 
-### Review of Deliverable 1: USLCI / Federal LCA Data Commons Management Document - DRAFT
-
-### Deliverable 2 planning
-* Agile methodology
-* Review Milestones and issues
-* Weekly sprints
-
-## Task 3
+## Task 4.3
 
 ### Kodak Data update
 
