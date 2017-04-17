@@ -5,7 +5,7 @@
 * LAC Group: Zac Coventry
 
 ## Action
-No items
+* USLCI Downloads folder should be updated as part of the Staging -> Production workflow
 
 ## Contract status update
 |Task | Deliverable | | | Due Date | Status |
@@ -34,6 +34,10 @@ No items
 ### Kodak Data update
 
 ### IMA Data update
+
+### Using openEI to publish Public Documents
+* The question: How do we use openEI to publish public facing files/documents?
+* BC will reach out to Debbie Brodt-Giles regarding using openEI to publish LCI data from past years and/or supplementary data
 
 ## Links
 This section holds the URLs for the linked text in this page.  To see the URLs, view this page as a text file.
