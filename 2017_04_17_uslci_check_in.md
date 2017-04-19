@@ -23,6 +23,7 @@
 ## Task 4.1
 
 ### Rename repos
+**Delayed until 4/24 meeting due to SSL certificate problems with Git**
 * *[Curation][curation]* -> *Review*
 * *[Mgmt][mgmt]* -> *Admin*
 
@@ -32,8 +33,12 @@
 ## Task 4.3
 
 ### Kodak Data update
+* Data published
+* Final data needs to be placed in AIP
 
 ### IMA Data update
+* CaCO3 has been reviewed.  
+* Currently waiting to hear back from Cara and Drew at SSC
 
 ### Using openEI to publish Public Documents
 * The question: How do we use openEI to publish public facing files/documents?
