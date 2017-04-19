@@ -1,5 +1,7 @@
 This page sets forth file conventions for data contained in the USLCI-MS' data repositories.  Many of these conventions remain a work-in-progress particularly those related to binary files.  A discussion of the complexities surrounding binary files and git repositories is available [[here|binary-files-and-git-repositories]].
 
+## Managing binary files related to a git repo
+
 ## [Admin Repo][admin]
 Binary files
   * Small binary files that are rarely updated are permitted inside this repo at the filepath shown below.  Examples of such files include icons and small images which contribute to core components of the Wiki
