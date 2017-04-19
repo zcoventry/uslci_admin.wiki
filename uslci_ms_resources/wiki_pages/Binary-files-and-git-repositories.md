@@ -1,64 +1,19 @@
-This page provides the rationale behind the current convention for managing binary files related to the USLCI-MS.
+This page provides the rationale behind the current [policy for managing binary files related to the USLCI-MS][binary_policy].
 
 ## Summary
 A policy for managing binary files related to a git repo should consider the following criteria: 
-* Data security (i.e. protection from theft and protection from accidental loss)
+* Data security (i.e. protection from theft or accidental loss)
 * Workflow simplicity
 * Version control performance
 
-Bearing these criteria in mind, there are three basic options for managing binary files:
+Bearing these criteria in mind, there are three generic strategies for managing binary files related to a git repo:
 1. Keep binary files outside of the repository
 2. Keep binary files inside of the repository
-3. Use [git-lfs][lfs] to manage the files
+3. Use a dedicated application (e.g., [git-lfs][lfs] to manage the files inside of the repository)
 
-Each of the three options bears significant trade offs which are briefly discussed below.  It is Zac Coventry's opinion that a combination of Options 1 and 2 best fits the USLCI-MS' use case.  Option 3 is not a viable option for the USLCI-MS because NREL's Enterprise GitHub version does not support [git-lfs][lfs]. See [Option 3](#option-3) for details
+Zac Coventry conducted an [inexhaustive literature review][lit_review] focusing on philosophical approaches, strategies, and applications for managing binary files related to git repositories.  He learned that each of the three options is coupled with significant trade offs which are briefly discussed below.
 
-[Heading](Page#heading) 
-
-## Problem statement
-At high-level, there are two options for storing binary files related to the USLCI-MS -- store them inside of the USLCI-MS' data repositories (repos) or store them somewhere else.  Unfortunately, both options are coupled with undesirable trade-offs related to the criteria referenced above.
-
-Integrating binary files into one or more of the USLCI-MS's repos provides strong data security since the data sit behind NREL's firewall and there are at least two copies of the data (i.e., the remote and local *master* branches).  Moreover, this strategy simplifies the management and curation workflows since all data is contained within the USLCI-MS.  
-
-Regarding version control performance, storing binary files inside of USLCI-MS repos carries advantages and disadvantages.  On the positive side, all data (including binary files) is placed under the git version control system.  On the negative side, git version control is not able to graphically display version differences in binary files.  Moreover, storing binary files in git repos tends to rapidly inflate the size of the repo which slows the performance of the git version control application.   
-
->Because of the decentralized nature of Git...changes in large binary files cause Git repositories to grow by the size of the file in question every time the file is changed and the change is committed. The growth directly affects the amount of data end users need to retrieve when they need to clone the repository [(Kontulainen 2015)][Kontulainen].
-
-<br>  
-> Git can store binary files, but you lose a lot of the functionality when you do so. As an example, if you store an .xlsx file in git, it won't be able to do any intelligent merging of changes to the file, which may undermine the usefulness of storing the file in git.
->
->Git also degrades performance when storing large binary files, because it ends up storing all the historical versions independently and transmitting them all any time you clone the repository. This problem is bad enough that recent versions of git have special large file support to work around the issue [(Popiel 2016)][Popiel
-
-One potential solution to the limitations discussed above is to implement [git-lfs][lfs] in the USLCI-MS repositories
-
-Storing binary files outside of USLCI-MS repos (e.g., in a directory on Box.com) carries one obvious advantage and several disadvantages.  The advantage is that the size of USLCI-MS repos is not inflated which means faster performance of the git version control application.  However one disadvantage is that all data related to the USLCI-MS is no longer contained within the system.  This adds complexity to the management and data curation processes and, potentially, decreases data security depending on where and how the data is stored.  A second disadvantage is that the data is no longer indexed within the git version control system.  Even though this system is imperfect for binary files, there may be no better version control option for such files.
-
-## Current USLCI-MS policy
-The USLCI-MS' current policy for managing binary files is to
-
-The USLCI-MS needs a long-term policy for how binary files are stored.  
-[[NREL's enterprise GitHub account manager is currently not open to enabling git-lfs on NREL's enterprise version of GitHub|201703 NREL git lfs conversation]].  This creates a quandary of where to story binary files associated with a repository.  Since git-lfs is not an option, the initial strategy was to store all binaries on a Box.com folder entitled, *uslci*.  However this created two new problems: 1) The Box.com url for at least one file did not consistently resolve even though the url was verified as correct by Zac Coventry; 2) Files related to the USLCI-MS were now being stored outside of the USLCI-MS.  The current policy for handling binary files is as follows:
-* Admin Repo: Binary files are stored inside of the repository at the filepaths listed below:
-  * Non-image binary files: *C:\Users\zcoventr\Documents\GitHub\uslci_mgmt\binaries*
-  * Images: *C:\Users\zcoventr\Documents\GitHub\uslci_mgmt\images*
-* AIP: Binary files stored at [Box.com/uslci/aip_binaries](aip_binaries)
-  * For the time being, AIP binaries were left outside of the repo because of their relatively large file size (*aip_binaries* = 7.8 MB)
-* All binary files inside of a repo are set to...
-
-No other repos currently contain binaries. The policy for binary files is likely to change in the future
-
-
-## Option 3
-* These notes were taken during a March 2017 phone conversation between Zac Coventry and T.J. (Martin) Rowe 
-* Contact info: TJ.Rowe@nrel.gov
-  * The best day to meet with Martin is generally on Thursday
-* Martin administers NREL's Enterprise GitHub account
-* His is not willing to implement git-lfs for NREL's GitHub account because:
-  * Git was not designed to handle binary files
-  * Currently the account is not licensed to run git-lfs
-  * NREL's current GitHub version does not support git-lfs
-  * Martin doesn't want to break NREL's GitHub account for the sake of a small number of users who want to store binaries
-* Nick Muerdter (Nick.Muerdter@nrel.gov) has also inquired about git-lfs
+Following the literature review Zac developed a [policy for managing binary files related to a git repo][binary_policy].
 
 ## Literature Review
 
@@ -118,14 +73,56 @@ Cost is based on both storage and bandwidth use.  Storage and bandwidth use of l
 * [SQR-001: Git LFS Architecture Note (Economou et al. 2015)][sqr]
 * [Using Git Large File Storage (LFS) for Data Repositories (AURA/LSST 2016)][aura]
 
-## How Do We Handle the Current LCACData Repo?
+## Tradeoffs associated with binary files associated with git repos
+
+### Option 1: Keep binary files insdie of the repository
+Integrating binary files into a git repo provides strong data security since, in NREL's case, the data sit behind NREL's firewall and there are at least two copies of the data (i.e., the remote and local *master* branches) in separate locations.  Moreover, this strategy simplifies the management and curation workflows since all data is contained at a single location.  
+
+Storing binary files inside of a git repo carries advantages and disadvantages related to version control performance.  On the positive side, all data (including binary files) is placed under the git version control system.  On the negative side, git version control is not able to graphically display version differences in binary files.  Moreover, storing large and/or frequently modified binary files in a git repo tends to rapidly inflate the size of the repo which slows the performance of the git version control application.   
+
+>Because of the decentralized nature of Git...changes in large binary files cause Git repositories to grow by the size of the file in question every time the file is changed and the change is committed. The growth directly affects the amount of data end users need to retrieve when they need to clone the repository [(Kontulainen 2015)][Kontulainen].
+
+<br>  
+> Git can store binary files, but you lose a lot of the functionality when you do so. As an example, if you store an .xlsx file in git, it won't be able to do any intelligent merging of changes to the file, which may undermine the usefulness of storing the file in git.
+>
+>Git also degrades performance when storing large binary files, because it ends up storing all the historical versions independently and transmitting them all any time you clone the repository. This problem is bad enough that recent versions of git have special large file support to work around the issue [(Popiel 2016)][Popiel]
+
+### Option 2: Keep binary files outside of the repository carries one obvious advantage and several disadvantages.  
+The advantage is that the size of the repo is not inflated by large or frequently modifed binary files which means faster performance of the git version control application. The disadvantage is that all data related to the repo is no longer stored in a central location.  This adds complexity to the management and data curation processes and, potentially, decreases data security depending on where and how the data is stored.  A second disadvantage is that the data is no longer indexed within the git version control system.  Even though this system is imperfect for binary files, there may be no better version control option for such files.
+
+### Option 3: Use a dedicated application for binary files
+Using a dedicated application (e.g., [git-lfs][lfs] for managing binary files related to a repository would seem to offer the most or all of the advantages of Options 1 and 2 and few of the disadvantages.  In particular, [git-lfs][lfs] appears to be particularly well suited the the USLCI-MS's use case.  However, a March 2017 phone conversation with NREL's enterprise GitHub Administrator, T.J. (Martin) Rowe (TJ.Rowe@nrel.gov) revealed that NREL's GitHub version does not permit git-lfs.  Mr. Rowe's rationale behind not allowing git-lfs is as follows:
+* Git was not designed to handle binary files
+* Currently the NREL account is not licensed to run git-lfs
+* NREL's current GitHub version does not support git-lfs
+* Mr. Rowe doesn't want to break NREL's GitHub account for the sake of a small number of users who want to store binaries
+
+However, Mr. Rowe also disclosed that there are others at NREL (e.g., Nick Muerdter; Nick.Muerdter@nrel.gov) who want to use git-lfs for their own data management and/or software development projects.
+
+N.B. The best day to meet with Martin is generally on Thursday
+
+## Option testing  
+[[NREL's enterprise GitHub account manager is currently not open to enabling git-lfs on NREL's enterprise version of GitHub|201703 NREL git lfs conversation]].  This creates a quandary of where to story binary files associated with a repository.  Since git-lfs is not an option, the initial strategy was to store all binaries on a Box.com folder entitled, *uslci*.  However this created two new problems: 1) The Box.com url for at least one file did not consistently resolve even though the url was verified as correct by Zac Coventry; 2) Files related to the USLCI-MS were now being stored outside of the USLCI-MS.  The current policy for handling binary files is as follows:
+* Admin Repo: Binary files are stored inside of the repository at the filepaths listed below:
+  * Non-image binary files: *C:\Users\zcoventr\Documents\GitHub\uslci_mgmt\binaries*
+  * Images: *C:\Users\zcoventr\Documents\GitHub\uslci_mgmt\images*
+* AIP: Binary files stored at [Box.com/uslci/aip_binaries](aip_binaries)
+  * For the time being, AIP binaries were left outside of the repo because of their relatively large file size (*aip_binaries* = 7.8 MB)
+* All binary files inside of a repo are set to...
+
+No other repos currently contain binaries. The policy for binary files is likely to change in the future
+
 It is difficult to remove binary files from a repo once they have been committed ([Winslow 2013][winslow]).  Consequently, we will probably need to retire the LCACData repo and start with a fresh repo.
 
+ It is Zac Coventry's opinion that a combination of Options 1 and 2 best fits the USLCI-MS' use case.  Option 3 is not a viable option for the USLCI-MS because NREL's Enterprise GitHub version does not support [git-lfs][lfs]. See [Option 3](#option-3) for details
 
+## Links
+This section contains the URLs for the linked text in this page. These URLs are intentionally not rendered when this page is viewed as HTML.  To see the URLs, view this page as a text file or [Markdown][markdown] file.
 [annex]: https://git-annex.branchable.com/
 [annex_remote]: http://git-annex.branchable.com/special_remotes/
 [aura]: https://developer.lsst.io/v/DM-7919/tools/git_lfs.html#using-git-large-file-storage-lfs-for-data-repositories
 [bigstore]: https://github.com/lionheart/git-bigstore
+[binary_policy]: https://github.nrel.gov/acarpent/uslci_mgmt/wiki/File-Conventions-Guide#managing-binary-files-related-to-a-git-repo
 [fat]: https://github.com/jedbrown/git-fat
 [Feldman]: https://www.jfrog.com/blog/git-lfs/
 [github_server]: https://github.com/git-lfs/git-lfs/wiki/Implementations
@@ -134,7 +131,9 @@ It is difficult to remove binary files from a repo once they have been committed
 [Kontulainen]: http://blog.deveo.com/storing-large-binary-files-in-git-repositories/
 [lfs]: https://git-lfs.github.com/
 [lfs_cost]: https://help.github.com/articles/about-storage-and-bandwidth-usage/
+[lit_review]: https://github.nrel.gov/acarpent/uslci_mgmt/wiki/Binary-files-and-git-repositories#literature-review
 [Linuxaria]: https://linuxaria.com/recensioni/storing-large-binary-files-in-git-repositories
+[markdown]: https://daringfireball.net/projects/markdown/  
 [media]: https://github.com/alebedev/git-media
 [Popiel]: https://www.quora.com/Should-binary-files-be-stored-in-a-Git-repository
 [Sijbrandij]: https://about.gitlab.com/2015/02/17/gitlab-annex-solves-the-problem-of-versioning-large-binaries-with-git/
