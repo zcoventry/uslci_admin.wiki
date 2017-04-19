@@ -1,4 +1,8 @@
-The USLCI-MS Data Curation Workflow describes how raw life cycle inventory (LCI) data is transformed into a publication-ready product and how both raw data and publication-quality data are preserved in a non-volatile format.
+The USLCI-MS Data Curation Workflow describes how life cycle inventory (LCI) data is received, reviewed, published, and preserved.  This workflow is broken down into four phases:
+1. Ingest
+2. Editorial
+3. Publication
+4. Preservation
 
 ## Evolution of the Curation Workflow
 The Curation Workflow has evolved over several years as engineers at the USDA's National Agricultural Library grappled with diverse challenges related to LCI curation.  A sampling of those challenges include questions regarding how to:
@@ -28,8 +32,14 @@ Previous data curation experience has produced a philosophical approach to data 
 These principles inform the curation workflow
 
 ## The curation workflow
-[[Ingest]]  
-[[Analysis]]  
-[[Editorial]]  
-[[Publication]]  
-[[Preservation]]  
+## Ingest
+* Receive and archive raw LCI data and supplementary information
+* Where possible, data are stored in a non-volatile format
+
+## Editorial
+Transformation of raw LCI data into a publication-ready product
+
+## Publication
+
+## Preservation
+* Preservation of raw data and published data in a non-volatile format.
