@@ -145,10 +145,10 @@ Mr. Rowe also disclosed that there are others at NREL (e.g., Nick Muerdter; Nick
 
 N.B. The best day to meet with Martin is generally on Thursday
 
-### Reconsidering Options 2 and 3
-Since git-lfs is not a viable option, Zac Coventry developed a binary file management strategy around Options 2 and 3.  Specifically, Option 2 is used for small binary files that are infrequently updated.  Examples of such files would be icons, logos, and images used to enhance the USLCI-MS' look and feel.  
+### Reconsidering Options 1 and 2
+Since git-lfs is not a viable option, Zac Coventry developed a binary file management strategy around Options 1 and 2.  Option 1 is used for large and/or frequently updated binary files such as openLCA databases (.zolca), Microsoft Office files (.docx; .xlsx; etc.), etc.  These binaries are stored outside of the USLCI-MS' repos and, instead, are placed inside of a Box.com folder entitled, *[uslci][uslci_box]*.  This approach has worked well although occasionally a Box.com url for one of the stored binaries fails to resolve and the file must be retrieved manually.
 
-Option 3 is used for all other binary files such as openLCA databases (.zolca), Microsoft Office files (.docx; .xlsx; etc.), etc.  These binaries are stored inside of a Box.com folder entitled, *[uslci][uslci_box]*.  This approach has worked well although occasionally a Box.com url for one of the stored binaries fails to resolve and the file must be retrieved manually.
+Option 2 is used for binaries that must be stored inside the USLCI-MS due to internal dependencies and for small binary files that are infrequently updated.  Examples of binaries that fit the Option 2 use case are images images used to enhance the USLCI-MS' look and feel such as icons, logos, etc. 
 
 ### What to do if a binary file is accidentally committed to a repo
 It is difficult to remove binary files from a repo once they have been committed ([Winslow 2013][winslow]).  However, Zac has sucessfully removed binary files and their version histories using the [BFG Repo Cleaner][bfg].
