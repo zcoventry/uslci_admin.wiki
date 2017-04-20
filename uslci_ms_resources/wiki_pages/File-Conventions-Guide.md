@@ -1,6 +1,21 @@
-This page sets forth file conventions for data contained in the USLCI-MS' data repositories.  Many of these conventions remain a work-in-progress particularly those related to binary files.  A discussion of the complexities surrounding binary files and git repositories is available [[here|binary-files-and-git-repositories]].
+This page sets forth file conventions for data contained in the USLCI-MS' data repositories.  Many of these conventions remain a work-in-progress.
 
-## Managing binary files related to a git repo
+## Managing binary files
+The challenge of managing binary files related to the USLCI-MS and potential solutions to that challenge are discussed in [Binary files and git repositories][binary_files].  The conventions for managing binary files are detailed below:
+
+### Large and/or frequently updated binary files
+Large and/or frequently updated binary files should be handled in accordance with [Option 1 in Binary files and git repositories][option1] which calls for storing binary files outside of a git repository. These binaries should appropriately named and then placed inside of a Box.com folder entitled, *[uslci][uslci_box]*.  In practice this approach has worked well although occasionally a Box.com url for one of the stored binaries fails to resolve and the file must be retrieved manually.
+
+Establishing clear criteria for what constitutes a *large and/or frequently updated* binary file is subjective.  A good rule of thumb is that the file should be greater than or equal to 1 MB and/or should be updated at least once a year.
+ Examples of files belonging outside of the USLCI-MS' repos would include openLCA databases (.zolca), Microsoft Office files (.docx; .xlsx; etc.), and .pdf files.
+
+### Small and rarely updated or binary files
+Small and rarely updated binary files should be handled in accordance with [Option 2 in Binary files and git repositories][option2] which calls for managing binary files as if they were text files.  This means that they should be indexed and tracked like any other file in the git repo.  
+
+The criteria for what constitutes a *"small and rarely updated* binary file is subjective.  A good rule of thumb is that the file should be less than 1 MB and should be updated less than once a year.  Examples of files which should be managed as if they were text files would
+
+
+
 
 ## [Admin Repo][admin]
 Binary files
