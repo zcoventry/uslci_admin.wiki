@@ -135,7 +135,7 @@ The disadvantages of this option are:
 ## Findings
 
 ### Why not use git-lfs?
-Based on the literature review and personal experience, it is Zac Coventry's opinion that Option 4 is the best option for managing binary files related to the USLCI-MS.  In particular, [git-lfs][lfs] appears to be particularly well suited the the USLCI-MS's use case due to its deep integration with GitHub.  However, a March 2017 phone conversation with NREL's enterprise GitHub Administrator, T.J. (Martin) Rowe (TJ.Rowe@nrel.gov) revealed that NREL's GitHub version does not permit git-lfs now will this functionality be added in the foreseeable future.  Mr. Rowe's rationale behind not allowing git-lfs is as follows:
+Based on the literature review and personal experience, it is Zac Coventry's opinion that Option 4 is the best option for managing binary files related to the USLCI-MS.  [Git-lfs][lfs] appears to be particularly well suited the the USLCI-MS's use case due to its deep integration with GitHub.  However, a March 2017 phone conversation with NREL's enterprise GitHub Administrator, T.J. (Martin) Rowe (TJ.Rowe@nrel.gov) revealed that NREL's GitHub version does not permit git-lfs now will this functionality be added in the foreseeable future.  Mr. Rowe's rationale behind not allowing git-lfs is as follows:
 * Git was not designed to handle binary files
 * Currently the NREL account is not licensed to run git-lfs
 * NREL's current GitHub version does not support git-lfs
@@ -146,33 +146,26 @@ Mr. Rowe also disclosed that there are others at NREL (e.g., Nick Muerdter; Nick
 N.B. The best day to meet with Martin is generally on Thursday
 
 ### Reconsidering Options 2 and 3
-Since git-lfs is not a viable option, Zac Coventry developed a binary file management strategy around Options 2 and 3.  Specifically, Option 2 is used for small binary files that are infrequently updated.  Examples of such files would be icons, logos, and images used to enhance the USLCI-MS' look and feel.
+Since git-lfs is not a viable option, Zac Coventry developed a binary file management strategy around Options 2 and 3.  Specifically, Option 2 is used for small binary files that are infrequently updated.  Examples of such files would be icons, logos, and images used to enhance the USLCI-MS' look and feel.  
 
-Option 3 is used for all other binary files such as openLCA databases (.zolca), Microsoft Office files (.docx; .xlsx; etc.), etc.  These binaries are stored inside of a Box.com folder entitled, *uslci*.  This approach has worked well although occasionally a Box.com url for one of the stored binaries fails to resolve and the file must be retrieved manually.
+Option 3 is used for all other binary files such as openLCA databases (.zolca), Microsoft Office files (.docx; .xlsx; etc.), etc.  These binaries are stored inside of a Box.com folder entitled, *[uslci][uslci_box]*.  This approach has worked well although occasionally a Box.com url for one of the stored binaries fails to resolve and the file must be retrieved manually.
 
-However this created two new problems: 1) The Box.com url for at least one file did not consistently resolve even though the url was verified as correct by Zac Coventry; 2) Files related to the USLCI-MS were now being stored outside of the USLCI-MS.  The current policy for handling binary files is as follows:
-* Admin Repo: Binary files are stored inside of the repository at the filepaths listed below:
-  * Non-image binary files: *C:\Users\zcoventr\Documents\GitHub\uslci_mgmt\binaries*
-  * Images: *C:\Users\zcoventr\Documents\GitHub\uslci_mgmt\images*
-* AIP: Binary files stored at [Box.com/uslci/aip_binaries](aip_binaries)
-  * For the time being, AIP binaries were left outside of the repo because of their relatively large file size (*aip_binaries* = 7.8 MB)
-* All binary files inside of a repo are set to...
-
-No other repos currently contain binaries. The policy for binary files is likely to change in the future
-
-It is difficult to remove binary files from a repo once they have been committed ([Winslow 2013][winslow]).  Consequently, we will probably need to retire the LCACData repo and start with a fresh repo.
-
- It is Zac Coventry's opinion that a combination of Options 1 and 2 best fits the USLCI-MS' use case.  Option 3 is not a viable option for the USLCI-MS because NREL's Enterprise GitHub version does not support [git-lfs][lfs]. See [Option 3](#option-3) for details
+### What to do if a binary file is accidentally committed to a repo
+It is difficult to remove binary files from a repo once they have been committed ([Winslow 2013][winslow]).  However, Zac has sucessfully removed binary files and their version histories using the [BFG Repo Cleaner][bfg].
 
 ## Links
 This section contains the URLs for the linked text in this page. These URLs are intentionally not rendered when this page is viewed as HTML.  To see the URLs, view this page as a text file or [Markdown][markdown] file.
 [annex]: https://git-annex.branchable.com/
 [annex_remote]: http://git-annex.branchable.com/special_remotes/
 [aura]: https://developer.lsst.io/v/DM-7919/tools/git_lfs.html#using-git-large-file-storage-lfs-for-data-repositories
+[bfg]: https://rtyley.github.io/bfg-repo-cleaner/
 [bigstore]: https://github.com/lionheart/git-bigstore
-[binary_policy]: https://github.nrel.gov/acarpent/uslci_mgmt/wiki/File-Conventions-Guide#managing-binary-files-related-to-a-git-repo
-[fat]: https://github.com/jedbrown/git-fat
-[Feldman]: https://www.jfrog.com/blog/git-lfs/
+[binary_policy]: https://github.nrel.gov/acarpent/uslci_mgmt/wiki/File-Conventions-Guide#managing-binary-files-related-to-a-git-repo  
+[fallengamer]: http://fallengamer.livejournal.com/93321.html  
+[fat]: https://github.com/jedbrown/git-fat  
+[Feldman]: https://www.jfrog.com/blog/git-lfs/  
+[git_ignore]: https://help.github.com/articles/ignoring-files/
+[git_system]: https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control  
 [github_server]: https://github.com/git-lfs/git-lfs/wiki/Implementations
 [gitlab]: https://about.gitlab.com/
 [gitlab_u]: https://www.youtube.com/watch?v=DawznUxYDe4
@@ -183,10 +176,13 @@ This section contains the URLs for the linked text in this page. These URLs are 
 [Linuxaria]: https://linuxaria.com/recensioni/storing-large-binary-files-in-git-repositories
 [markdown]: https://daringfireball.net/projects/markdown/  
 [media]: https://github.com/alebedev/git-media
+[partzsch]: http://blog.stephan-partzsch.de/how-to-ignore-changes-in-tracked-files-with-git/  
 [Popiel]: https://www.quora.com/Should-binary-files-be-stored-in-a-Git-repository
 [Sijbrandij]: https://about.gitlab.com/2015/02/17/gitlab-annex-solves-the-problem-of-versioning-large-binaries-with-git/
 [sqr]: https://sqr-001.lsst.io/
+[strategies]:  https://github.nrel.gov/acarpent/uslci_mgmt/wiki/Binary-files-and-git-repositories#strategies-for-managing-binary-files-associated-with-git-repos  
 [sym]: https://github.com/cdunn2001/git-sym
+[uslci_box]: https://app.box.com/s/lvmwdnw00emgbwk2872vsce4k6irvgob
 [visual_studio]: https://www.visualstudio.com/en-us/docs/git/manage-large-files
 [Vorac]: http://softwareengineering.stackexchange.com/questions/312475/optimize-a-git-repo-containing-large-binary-files
 [winslow]: https://robinwinslow.uk/2013/06/11/dont-ever-commit-binary-files-to-git/
