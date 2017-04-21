@@ -43,8 +43,11 @@ This section contains the URLs for the linked text in this page. These URLs are 
 [aip]: https://github.nrel.gov/acarpent/uslci_aip  
 [aip_binaries]: https://app.box.com/s/kc508zu7t754fmd26wc8vmlr6adz197u  
 [bad_link]: https://github.nrel.gov/acarpent/uslci_mgmt/wiki/Bad-link  
-[binary_tree]: https://github.nrel.gov/acarpent/uslci_mgmt/blob/master/images/misc/binary_files_lr.png
+ [binary_files]:  
+[binary_tree]: https://github.nrel.gov/acarpent/uslci_mgmt/blob/master/images/misc/binary_files_lr.png  
 [markdown]: https://daringfireball.net/projects/markdown/  
-[review]: https://github.nrel.gov/acarpent/uslci_curation  
-[simple]: https://github.nrel.gov/acarpent/uslci_mgmt/blob/master/images/arch_L01_simple.png  
+[option1]:  https://github.nrel.gov/acarpent/uslci_mgmt/wiki/Binary-files-and-git-repositories#option-1-keep-binary-files-outside-of-the-repository  
+   [option2]: https://github.nrel.gov/acarpent/uslci_mgmt/wiki/Binary-files-and-git-repositories#option-2-keep-binary-files-inside-of-the-repository-and-manage-them-as-if-they-are-text-files  
+[review]: https://github.nrel.gov/acarpent/uslci_curation    
+[simple]: https://github.nrel.gov/acarpent/uslci_mgmt/blob/master/images/arch_L01_simple.png   
 [uslci]: https://uslci.lcacommons.gov/  
