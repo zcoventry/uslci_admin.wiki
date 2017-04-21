@@ -49,4 +49,4 @@ This section contains the URLs for the linked text in this page. These URLs are 
 [review]: https://github.nrel.gov/acarpent/uslci_curation   
 [simple]: https://github.nrel.gov/acarpent/uslci_mgmt/blob/master/images/arch_L01_simple.png   
 [uslci]: https://uslci.lcacommons.gov/  
-[uslci_version: 
+[uslci_version]: https://github.nrel.gov/acarpent/uslci_mgmt/wiki/Bad-link
