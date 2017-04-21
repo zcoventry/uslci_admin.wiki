@@ -35,6 +35,6 @@ This section contains the URLs for the linked text in this page. These URLs are 
 [tag]: https://git-scm.com/book/en/v2/Git-Basics-Tagging  
 [wiki_diagrams]: https://github.com/jgraph/draw.io/wiki/Embed-Diagrams  
 [wiki_anchors]: https://github.com/gollum/gollum/issues/587  
-[wiki_anchor_pic]: https://github.nrel.gov/acarpent/uslci_mgmt/blob/master/images/screenshots/wiki_anchors.PNG  
+[wiki_anchor_pic]: https://github.nrel.gov/acarpent/uslci_mgmt/blob/master/images/misc/wiki_anchors.PNG  
 [wiki_links]: https://help.github.com/articles/adding-links-to-wikis/  
 [wiki_offline]: https://github.nrel.gov/acarpent/uslci_mgmt/wiki  
