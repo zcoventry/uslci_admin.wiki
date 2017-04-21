@@ -8,7 +8,7 @@ The USLCI-MS' convention for storing binary files is to place them inside a USLC
   2. Frequency of revision 
   3. File size
 
-The above criteria have been developed into a decision tree for storing binary files.  
+The above criteria have been developed into a [decision tree][binary_tree_link] for storing binary files.  
 ![Binary file decision tree][binary_tree]   
 
 ***Data Review Repo?*** considers whether or not a binary file belongs in the Data Review Repo?  If it does, then the binary can be stored in the USLCI-MS without consideration of other storage location criteria.  ***Dependencies?*** considers if a file is a critical internal dependency for the USLCI-MS system.  By **critical internal dependency** we mean that if the file is removed from the USLCI-MS the system's intended performance and/or look and feel will be negatively affected.  An example of a file meeting this criteria is the [logo used on the wiki's footer][logo]. ***Revised < 1x/yr*** considers a file's frequency of revision.  If it is updated less than once a year it can be stored in a USLCI-MS repo (assuming it meets the File Size criterion); otherwise it should be stored in the Box.com folder.  Finally, ***Size < 1 MB*** considers file size.  The objective here is to minimize large files in the USLCI-MS' repositories so as to maintain a satisfactory level of performance (i.e., speed) in the git application.
@@ -41,6 +41,7 @@ This section contains the URLs for the linked text in this page. These URLs are 
 [aip_binaries]: https://app.box.com/s/kc508zu7t754fmd26wc8vmlr6adz197u  
 [bad_link]: https://github.nrel.gov/acarpent/uslci_mgmt/wiki/Bad-link  
 [binary_tree]: https://github.nrel.gov/acarpent/uslci_mgmt/blob/master/images/misc/binary_files_lr.png  
+[binary_tree_link]: https://github.nrel.gov/acarpent/uslci_mgmt/blob/master/images/misc/binary_files_lr.png  
 [logo]: https://github.nrel.gov/acarpent/uslci_mgmt/blob/master/images/icons/nrel_logo.png  
 [markdown]: https://daringfireball.net/projects/markdown/  
 [option1]:  https://github.nrel.gov/acarpent/uslci_mgmt/wiki/Binary-files-and-git-repositories#option-1-keep-binary-files-outside-of-the-repository  
