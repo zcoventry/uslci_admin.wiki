@@ -1,7 +1,7 @@
 This page sets forth file conventions for data contained in the USLCI-MS' data repositories.  Many of these conventions remain a work-in-progress.
 
 ## Managing binary files
-The challenge of managing binary files related to the USLCI-MS and potential solutions to that challenge are discussed in [Binary files and git repositories][binary_files].  The conventions for managing binary files are detailed below:
+The challenge of managing binary files related to the USLCI-MS and potential solutions to that challenge are discussed in *[[Binary files and git repositories]]*.  The conventions for managing binary files are detailed below:
 
 ### Large and/or frequently updated binary files
 Large and/or frequently updated binary files should be handled in accordance with [Option 1 in Binary files and git repositories][option1] which calls for storing binary files outside of a git repository. These binaries should appropriately named and then placed inside of a Box.com folder entitled, *[uslci][uslci_box]*.  In practice this approach has worked well although occasionally a Box.com url for one of the stored binaries fails to resolve and the file must be retrieved manually.
