@@ -16,7 +16,7 @@ The Curation Workflow has evolved over several years as engineers at the USDA's 
 More recently, the development of this workflow is the result of the [[02 24 2017 -- Data Submission Workflow Run-Through | February 24, 2017 Data Submission Workflow Run-Through meeting]] and the [[Data Submission Review Specifications]] which were developed as a follow-up to that meeting.
 
 ## Philosophical approach
-Previous data curation experience has produced a philosophical approach to data curation.  This approach is a work-in-progress and is heavily influenced by Tim Peters' [https://www.python.org/dev/peps/pep-0020/#id4 Zen of Python] (i.e. the first six principles are direct quotations of Peter's work).  The current list of principles includes:
+Previous data curation experience has produced a philosophical approach to data curation.  This approach is a work-in-progress and is heavily influenced by Tim Peters' [Zen of Python][zen_of_python] (i.e. the first six principles are direct quotations of Peter's work).  The current list of principles includes:
 
 1. ''Simple is better than complex''
 2. ''Flat is better than nested''
@@ -44,3 +44,8 @@ Transformation of raw LCI data into a publication-ready product
 
 ## Preservation
 * Preservation of raw data and published data in a non-volatile format.
+
+## Links
+This section contains the URLs for the linked text in this page. These URLs are intentionally not rendered when this page is viewed as HTML.  To see the URLs, view this page as a text file or [Markdown][markdown] file.
+[markdown]: https://daringfireball.net/projects/markdown/  
+[zen_of_python]: https://www.python.org/dev/peps/pep-0020/#id4  
