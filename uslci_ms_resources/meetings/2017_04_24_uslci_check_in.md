@@ -5,6 +5,7 @@
 * LAC Group: Zac Coventry
 
 ## Action
+No items
 
 ## Contract status update
 |Task | | Deliverable | Due Date | Status |
@@ -14,7 +15,7 @@
 | 4.2 | 3 | Data development and submittal guidance document - DRAFT | 5/1 | WIP  |
 | 4.2 | 4 | Data development and submittal guidance document - FINAL | 6/1 | Not Started |
 | 4.3 | 5 | LCA Data Review | As needed | Ongoing
-| 4.3 |  | 5.1 Kodak -- Scanners | 3/31<br>4/21 | Published<br>WIP -- Preservation |
+| 4.3 |  | 5.1 Kodak -- Scanners | 3/31<br>4/24<br>6/30 | Published<br>AIP<br>Minor Updates |
 | 4.3 |  | 5.2 IMA -- CaCO3 | 6/30 | WIP -- Editorial |
 | 4.4 | 6 | Federal Data Commons Coordination Report - DRAFT | 8/1 | Not Started |
 | 4.4 | 7 | Federal Data Commons Coordination Report - DRAFT | 9/29 | Not Started |
@@ -51,7 +52,10 @@ In progress
 ## Task 4.3 Provide data review for life cycle inventory datasets submitted to the USLCI
 
 ### Kodak Data update
-* Touched base with Mahi.  This will be wrapped up this week.
+* Data stored in AIP
+* Ongoing issues with transitions: Review --> Staging --> Production
+  * Significant time *sink*
+  * Much of this is out of our hands and ZC does not expect a fast resolution
 
 ### IMA Data update
 * Received updates from Drew last week
