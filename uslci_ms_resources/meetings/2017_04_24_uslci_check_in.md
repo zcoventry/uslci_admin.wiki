@@ -5,7 +5,6 @@
 * LAC Group: Zac Coventry
 
 ## Action
-* USLCI Downloads folder should be updated as part of the Staging -> Production workflow
 
 ## Contract status update
 |Task | | Deliverable | Due Date | Status |
@@ -22,6 +21,9 @@
 
 ## Task 4.1 Alignment of USLCI with LCA Commons
 
+### Deliverable 2: USLCI / Federal LCA Data Commons Management Document - FINAL
+* Due next Monday.  On track.
+
 ### Rename repos
 * *[Curation][curation]* -> *Review*
 * *[Mgmt][mgmt]* -> *Admin*
@@ -33,7 +35,8 @@
   * USLCI-MS architecture
   * Strategies for handling binary files
 
-### 4/19 TWG Meeting Recap
+### [4/19 TWG Meeting Recap][twg]
+* ZC to prepare presentation of TWG Mission and Deliverables
 
 ### LCA XVII
 Should ZC start making arrangements to attend?
@@ -41,11 +44,18 @@ Should ZC start making arrangements to attend?
 ## Task 4.2 Develop a data development and submittal guidance document
 In progress
 
+### Deliverable 3: Data development and submittal guidance document - DRAFT
+* Due next Monday
+* Request to delay until 5/22
+
 ## Task 4.3 Provide data review for life cycle inventory datasets submitted to the USLCI
 
 ### Kodak Data update
+* Touched base with Mahi.  This will be wrapped up this week.
 
 ### IMA Data update
+* Received updates from Drew last week
+* Will push info back to Drew next week
 
 ## Task 4.4 Develop LCA Commons Coordination Report
 No activity
@@ -58,4 +68,5 @@ This section holds the URLs for the linked text in this page.  To see the URLs, 
 [bfg]:https://rtyley.github.io/bfg-repo-cleaner/
 [curation]: https://github.nrel.gov/acarpent/uslci_curation
 [deliverable]: https://app.box.com/files/0/f/20826158974/1/f_133252897180
-[mgmt]: https://github.nrel.gov/acarpent/uslci_mgmt
+[mgmt]: https://github.nrel.gov/acarpent/uslci_mgmt  
+[twg]: https://app.box.com/s/e2b63trkp7ernxtvcolcshep1uoennwi
