@@ -5,27 +5,29 @@
 
 ## Version control  
 * [Commit history -- viewing][commit_view]  
-* [Renaming a remote repo][rename_remote]
+* [Change a commit message][change_commit]  
+* [Renaming a remote repo][rename_remote]  
 * [Tagging][tag]  
 
 ## Wiki 
-* [About writing and formatting on GitHub][about_writing]
-* [Basic writing and formatting syntax][basic_syntax]
-* Page links
-  * [General introduction][wiki_links] 
-  * Links to anchors
+* [About writing and formatting on GitHub][about_writing]  
+* [Basic writing and formatting syntax][basic_syntax]  
+* Page links  
+  * [General introduction][wiki_links]   
+  * Links to anchors  
     <br> 
       ![Links to anchors][wiki_anchor_pic]  
 
 
       >Screenshot from merrihew's 9/21/2014 comment on [Intra-page wiki links to header anchors][wiki_anchors]
 
-* [Tables][tables]
+* [Tables][tables]  
 
-## Links
+## Links  
 This section contains the URLs for the linked text in this page. These URLs are intentionally not rendered when this page is viewed as HTML.  To see the URLs, view this page as a text file or [Markdown][markdown] file.
 [about_writing]: https://help.github.com/articles/about-writing-and-formatting-on-github/  
 [basic_syntax]: https://help.github.com/articles/basic-writing-and-formatting-syntax/  
+[change_commit]: https://help.github.com/articles/changing-a-commit-message/
 [cheat]: https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet  
 [commit_view]: https://git-scm.com/book/en/v2/Git-Basics-Viewing-the-Commit-History  
 [git_setup]: https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup  
