@@ -1,6 +1,8 @@
-The LCA Commons Data Curation Workflow is concerned with the:
-# Transformation of raw life cycle inventory (LCI) data into a published product
-# Preservation of raw and published LCI data in a non-volatile format
+The USLCI-MS Data Curation Workflow is concerned with the curation of Life Cycle Inventory Data Submitted to the [U.S. Life Cycle Inventory Datatabase (USLCI)][uslci].
+
+:
+  * Transformation of raw life cycle inventory (LCI) data into a published product
+  * Preservation of raw and published LCI data in a non-volatile format
 
 The word, ''curation'', is intentional in that NAL is accepting responsibility for preserving data as provided by its owners and also displaying that data in an appropriate c
 
