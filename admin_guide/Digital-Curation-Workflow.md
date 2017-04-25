@@ -5,20 +5,26 @@
 The USLCI-MS Digital Curation Workflow is concerned with publishing and preserving life cycle inventory (LCI) data submitted to the [U.S. Life Cycle Inventory Datatabase (USLCI)][uslci].  This document summarizes preceeding curation projects which inform the current workflow.  It then sets forth the high-level objectives of the Curation Workflow and then provides a detailed functional description of the workflow in its current state.  Finally, it suggests challenges and priorities for the Curation Workflow's ongoing development.
 
 ## Background
-The Curation Workflow has evolved over several years as engineers at the USDA's National Agricultural Library grappled with diverse challenges related to LCI curation.  A sampling of those challenges include questions regarding how to:
-* Receive LCI data
-* Wrangle inconsistent data and metadata standards into a cohesive data model
-* Maintain an audit trail of changes to the data over time
-* Publish the data in an accessible and useful format
-* Preserve the data over time
-* Effectively serve the needs of both data providers and data users
+The field of environmental life cycle assessment (LCA) is a relatively young science whose standards for data development and publication remain in flux.  This has fostered heterogeneity among the data formats and database schemas used by LCA software.  This heterogeneity creates challenges for both LCA practitioners and LCI data publishers.  Data publishers are presented with the broach challenge of accomodating the needs of both data providers and data users.  Both groups are interested in minimizing the transactions costs associated with publishing or acquiring data, respectively.  
 
-More recently, the development of this workflow is the result of the [[02 24 2017 -- Data Submission Workflow Run-Through | February 24, 2017 Data Submission Workflow Run-Through meeting]] and the [[Data Submission Review Specifications]] which were developed as a follow-up to that meeting.
+At a more granular level, a sample of challenges regularly encountered by data publishers includes:
+* Ingesting data from different LCA software applications
+* Wrangling inconsistent data and metadata standards into a cohesive data model
+* Maintaining proper linkages between discrete data elements
+* Protecting data integrity through a formal review process
+* Publishing the data in a format that can be used in multiple software applications
+* Maintaining an audit trail of changes to the data over time
+* Preserving the data in a non-volatile format
+
+One response to the above challenges has been the formation of an "informal ad hoc working group on LCA data interoperability to focus on enabling data interchange," (Carpenter et al., 2016).  Constituents of this working group have undertaken a series of projects which addressed one or more of the above challenges.  A brief discussion of some of projects most relevant to the USLCI-MS' Digital Curation Workflow is presented below.
 
 ### NETL coal data curation
 
+
 ### University of Arkansas swine data curation
 The specifications contained herein are distilled from lessons set forth in the [[University of Arkansas Swine Project Report]] and, in particular, it's supplementary page, ''[[Dangling Flow Replacement Workflow]]''.
+
+More recently, the development of this workflow is the result of the [[02 24 2017 -- Data Submission Workflow Run-Through | February 24, 2017 Data Submission Workflow Run-Through meeting]] and the [[Data Submission Review Specifications]] which were developed as a follow-up to that meeting.
 
 ## Philosophical approach
 Previous data curation experience has produced a philosophical approach to data curation.  This approach is a work-in-progress and is heavily influenced by Tim Peters' [Zen of Python][zen_of_python] (i.e. the first six principles are direct quotations of Peter's work).  The current list of principles includes:
@@ -432,7 +438,6 @@ Three classes of validation tests:
 ### Preservation
 * Preservation of raw data and published data in a non-volatile format.
 * Testing to confirm that AIP record is viable
-
 
 ## Links
 This section contains the URLs for the linked text in this page. These URLs are intentionally not rendered when this page is viewed as HTML.  To see the URLs, view this page as a text file or [Markdown][markdown] file.
