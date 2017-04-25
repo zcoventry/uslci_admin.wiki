@@ -5,7 +5,8 @@
 * LAC Group: Zac Coventry
 
 ## Action
-No items
+* (ZC) Schedule a meeting with Jon Weers
+* (ZC) Schedule a meeting with Peter and Ezra to discuss transitions: Data review -> Staging -> Production
 
 ## Contract status update
 |Task | | Deliverable | Due Date | Status |
@@ -35,6 +36,8 @@ No items
 * Request: 30-60 min meeting with Jon Weers to discuss:
   * USLCI-MS architecture
   * Strategies for handling binary files
+* Conversation
+  * From a data user's perspective, it would be ideal to have supporting information available on the USLCI website for each unit process.  The supporting information could be made accessible via a new tab (e.g., "General information", "Administrative information", ..., "Supporting information" or via a new field under the "Modeling and validation" tab.  The *Supporting information* field would link to an external website from where the supporting information could be downloaded.  The external website could potentially be on openEI and could be made simple or more sophisticated.
 
 ### [4/19 TWG Meeting Recap][twg]
 * ZC to prepare presentation of TWG Mission and Deliverables
