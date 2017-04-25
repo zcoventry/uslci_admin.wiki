@@ -1,23 +1,14 @@
-The USLCI-MS Data Curation Workflow is concerned with the curation of Life Cycle Inventory Data Submitted to the [U.S. Life Cycle Inventory Datatabase (USLCI)][uslci].
+*Digital curation involves maintaining, preserving and adding value to digital research data throughout its lifecycle.<br><br>The active management of research data reduces threats to their long-term research value and mitigates the risk of digital obsolescence. Meanwhile, curated data in trusted digital repositories may be shared among the wider UK research community.<br><br>As well as reducing duplication of effort in research data creation, curation enhances the long-term value of existing data by making it available for further high quality research (Digital Curation Centre 2017).*
+
+---
+<br>
+The USLCI-MS Digital Curation Workflow is concerned with receiving, reviewing, publishsing and preserving life cycle inventory data submitted to the [U.S. Life Cycle Inventory Datatabase (USLCI)][uslci].
 
 :
   * Transformation of raw life cycle inventory (LCI) data into a published product
   * Preservation of raw and published LCI data in a non-volatile format
 
-The word, ''curation'', is intentional in that NAL is accepting responsibility for preserving data as provided by its owners and also displaying that data in an appropriate c
 
-The process is workflow is buil
-
-
-
-
-receiving raw life cycle inventory (LCI) data from data providers 
-
-These specifications describe the LCA Commons Data Curation workflow from start to finish.  T
-
-High-level page is ''Curation Workflow Specifications''
-* Our repository is a museum
-* Each file is a display
 
 This page sets forth review specifications for data submitted to the LCA Commons from an external data provider.  The specifications contained herein are distilled from lessons set forth in the [[University of Arkansas Swine Project Report]] and, in particular, it's supplementary page, ''[[Dangling Flow Replacement Workflow]]''.
 
