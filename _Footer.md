@@ -3,5 +3,3 @@
 
 [nrel_logo]: https://github.nrel.gov/acarpent/uslci_mgmt/blob/master/images/nrel_logo.png
 [nrel_home]: http://www.nrel.gov
-
-test
