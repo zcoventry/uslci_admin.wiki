@@ -19,12 +19,40 @@ At a more granular level, a sample of challenges regularly encountered by data p
 One response to the above challenges has been the formation of an "informal ad hoc working group on LCA data interoperability to focus on enabling data interchange," (Carpenter et al., 2016).  Constituents of this working group have undertaken a series of projects which addressed one or more of the above challenges.  A brief discussion of some of projects most relevant to the USLCI-MS' Digital Curation Workflow is presented below.
 
 ### NETL coal data curation
+>Note: The contents of this section synopsize previous work from:
+* Coal Database Conversion: Final Comments (Jones, 2014)
+* NETL Coal Life Cycle Inventory openLCA Database: A Plan for Moving Forward (Coventry, 2015)
+* NETL Coal Life Cycle Inventory: Project Update (7/16/2014) (Coventry, Jones, & Cooney, 2014)
 
+The objective of the NETL coal data curation project was a collaborative effort between the National Agricultural Library (NAL), the National Energy Technology Laboratory (NETL), and the National Renewable Energy Laboratory (NREL).  The project's objective was to publish an open source version of NETL's existing coal LCI database.  In particular, the open source version was intended to be machine readable and paired with robust metadata.
+
+Due to coordination challenges, the project was divided into two phases.  Phase I began in November 2013 and extended into September 2014.  This phase produced a manual method for converting NETL LCI datasets into the openLCA format, an incomplete openLCA Database, and a summary document entitled, NETL Coal Life Cycle Inventory: Project Update (Coventry, Jones, & Cooney, 2014).   
+
+Phase II began in February 2015 at the Meeting of the Technical Working Group on Federal Data Interoperability in Golden, CO.  Following the meeting a plan was set forth which clarified institutional roles, reorganized workflows, and established concrete steps toward publishing the open source version of the coal LCI database (Coventry, 2015).  The database was published on a rebranded version of the USLCI in February 2016.
+
+Key lessons learned from the NETL coal data curation project were:
+  * A dedicated project manager helped maintain institutional focus in the midst of competing priorities
+  * Active management-level support permitted lower-level engineers to engage and make progress
+  * Access to the original LCI data modelers permitted rapid resolution of modeling questions and discrepancies
 
 ### University of Arkansas swine data curation
-The specifications contained herein are distilled from lessons set forth in the [[University of Arkansas Swine Project Report]] and, in particular, it's supplementary page, ''[[Dangling Flow Replacement Workflow]]''.
+Resources:
+  * [[University of Arkansas Swine Project Report]]
+  * Supplementary page [[Dangling Flow Replacement Workflow]]
+  * 02 24 2017 -- Data Submission Workflow Run-Through
+  * [[Data Submission Review Specifications]] which were developed as a follow-up to that meeting.
 
-More recently, the development of this workflow is the result of the [[02 24 2017 -- Data Submission Workflow Run-Through | February 24, 2017 Data Submission Workflow Run-Through meeting]] and the [[Data Submission Review Specifications]] which were developed as a follow-up to that meeting.
+The Swine Data Curation project began in 2013 as a cooperative agreement between the University of Arkansas and the National Agricultural Library to prepare animal production datasets for the LCA Commons.  Zac Coventry joined the project in September 2015 and quickly became the project's principle curator.  Zac's curation efforts spanned four different curation iterations (Table XX).  These iterations capture the progression of the Swine Project from basic questions regarding how well the data conformed with the LCA Commons Submission Guidelines to the development of workflows and tools for actually curating the data.
+
+###### Table XX. Swine data curation iterations, dates, objectives, and findings
+| Start Date | End Date | Iteration | Objective | Key Finding(s)
+|:---:|:---:|:---:|:---|:---|
+| 10/20/2015 | 1/26/2016 | Swine v1 | Answer the following questions:<br>1. Are the Submission Guidelines comprehendable?<br>2. How much of the data verification process can be automated?<br>3. Does the swine dataset comply with the LCA Commons Submission Guidelines? | 84% (n=1345) of SWINE_1's elementary flows were not connecting with impact methods |
+| 02/22/2016 | 03/22/2016 | Swine v2 | Identify strategy for resolving dangling flows | 85% (n=1354) of SWINE_2 elementary flows could potentially be replaced with surrogate flows from METHODS_1 |
+| 05/23/2016 | 10/06/2016 | Swine v3| 1. Merge three Swine product systems into a single database<br>2. Connect dangling elementary flows with surrogates |
+| 10/12/2016 | 12/29/2016 | Swine v4 | Correct modeling and connectivity errors discovered by Ben Putman |
+
+Most importantly, the Swine Data Curation project functioned as a stepping stone toward the development of a generalized LCA Commons data curation workflow.  In turn, that workflow has been informed the development of the digital curation strategy set forth in this document.
 
 ## Philosophical approach
 Previous data curation experience has produced a philosophical approach to data curation.  This approach is a work-in-progress and is heavily influenced by Tim Peters' [Zen of Python][zen_of_python] (i.e. the first six principles are direct quotations of Peter's work).  The current list of principles includes:
