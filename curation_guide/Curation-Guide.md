@@ -1,1 +1,1 @@
-* Slack as a communication tool
+* [[USLCI Submission Guidance]]
