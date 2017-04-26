@@ -7,6 +7,7 @@
 ## Action
 * (ZC) Schedule a meeting with Jon Weers
 * (ZC) Schedule a meeting with Peter and Ezra to discuss transitions: Data review -> Staging -> Production
+* ZC Talk with Jocelyn McNamara about budget for LCA XVII
 
 ## Contract status update
 |Task | | Deliverable | Due Date | Status |
@@ -32,10 +33,14 @@
 
 ### USLCI documents on openEI
 * Where does storing  USLCI documents on openEI fall on the priority list?
+  * BC's feedback
+    * This is a low priority for now.  BC will need to acquire funding before this can happen.
   * Future need: USLCI cleanup
 * Request: 30-60 min meeting with Jon Weers to discuss:
   * USLCI-MS architecture
   * Strategies for handling binary files
+  * BC's USLCI priorities: Easy; Sustainable.
+    * ZC added: manageable; minimize cost.
 * Conversation
   * From a data user's perspective, it would be ideal to have supporting information available on the USLCI website for each unit process.  The supporting information could be made accessible via a new tab (e.g., "General information", "Administrative information", ..., "Supporting information" or via a new field under the "Modeling and validation" tab.  The *Supporting information* field would link to an external website from where the supporting information could be downloaded.  The external website could potentially be on openEI and could be made simple or more sophisticated.
 
@@ -44,7 +49,7 @@
 
 ### LCA XVII
 Should ZC start making arrangements to attend?
-
+* ZC should talk with Jocelyn McNamara about budget for conference
 ## Task 4.2 Develop a data development and submittal guidance document
 In progress
 
