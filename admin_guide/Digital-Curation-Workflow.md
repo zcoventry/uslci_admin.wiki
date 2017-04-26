@@ -36,74 +36,79 @@ Key lessons learned from the NETL coal data curation project were:
   * Access to the original LCI data modelers permitted rapid resolution of modeling questions and discrepancies
 
 ### University of Arkansas swine data curation
-Resources:
-  * [[University of Arkansas Swine Project Report]]
-  * Supplementary page [[Dangling Flow Replacement Workflow]]
-  * 02 24 2017 -- Data Submission Workflow Run-Through
-  * [[Data Submission Review Specifications]] which were developed as a follow-up to that meeting.
+The Swine Data Curation project began in 2013 as a cooperative agreement between the University of Arkansas and the National Agricultural Library to prepare animal production datasets for the LCA Commons.  Zac Coventry joined the project in September 2015.  This project summary focuses on the project's development after Zac's arrival.
 
-The Swine Data Curation project began in 2013 as a cooperative agreement between the University of Arkansas and the National Agricultural Library to prepare animal production datasets for the LCA Commons.  Zac Coventry joined the project in September 2015 and quickly became the project's principle curator.  Zac's curation efforts spanned four different curation iterations (Table XX).  These iterations capture the progression of the Swine Project from basic questions regarding how well the data conformed with the LCA Commons Submission Guidelines to the development of workflows and tools for actually curating the data.
+Zac's curation efforts spanned four different curation iterations (Table XX) which reflect the project's progression over time.  The project began with basic questions about how well the Swine data conformed with the LCA Commons Submission Guidelines, progressed to the development of data curation tools and workflows, and culminated with a curated dataset ready for publication.
 
 ###### Table XX. Swine data curation iterations, dates, objectives, and findings
-| Start Date | End Date | Iteration | Objective | Key Finding(s)
+| Start Date | End Date | Iteration | Objective(s) | Key Finding(s) and/or Outputs
 |:---:|:---:|:---:|:---|:---|
-| 10/20/2015 | 1/26/2016 | Swine v1 | Answer the following questions:<br>1. Are the Submission Guidelines comprehendable?<br>2. How much of the data verification process can be automated?<br>3. Does the swine dataset comply with the LCA Commons Submission Guidelines? | 84% (n=1345) of SWINE_1's elementary flows were not connecting with impact methods |
+| 10/20/2015 | 1/26/2016 | Swine v1 | Answer the following questions:<br>**1.** Are the Submission Guidelines comprehendable?<br>**2.** How much of the data verification process can be automated?<br>**3.** Does the swine dataset comply with the LCA Commons Submission Guidelines? | 84% (n=1345) of SWINE_1's elementary flows were not connecting with impact methods |
 | 02/22/2016 | 03/22/2016 | Swine v2 | Identify strategy for resolving dangling flows | 85% (n=1354) of SWINE_2 elementary flows could potentially be replaced with surrogate flows from METHODS_1 |
-| 05/23/2016 | 10/06/2016 | Swine v3| 1. Merge three Swine product systems into a single database<br>2. Connect dangling elementary flows with surrogates |
-| 10/12/2016 | 12/29/2016 | Swine v4 | Correct modeling and connectivity errors discovered by Ben Putman |
+| 05/23/2016 | 10/06/2016 | Swine v3| **1.** Replace Swine dangling elementary flows with openLCA surrogates<br>**2.** Analyze the fidelity of the openLCA version of the Swine database vis-a-vis the SimaPro version | **1a.** SQL script that generates pairings between Swine dangling flows and recommended surrogates<br>**1b.** Process for validating/editing the flow pairings<br>**1c.** Replacement of dangling elementary flows with their surrogates |
+| 10/12/2016 | 12/29/2016 | Swine v4 | **1.** Correct a handful of errors discovered in the SimaPro model<br>**2.** Replace as many CUTOFF technosphere flows as possible with surrogates developed by the University of Arkansas | **1.** Modelling errors corrected<br>**2.** Cut-off flows replaced with the DataSmart version of the University of Arkansas flows.
 
-Most importantly, the Swine Data Curation project functioned as a stepping stone toward the development of a generalized LCA Commons data curation workflow.  In turn, that workflow has been informed the development of the digital curation strategy set forth in this document.
+The curation process was formally documented in the University of Arkansas Swine Project Report (Coventry, Kahn, & Arbuckle, 2017b) and in a supplementary document, the Dangling Flow Replacement Workflow (Coventry, Kahn, & Arbuckle, 2017a).  These documents were key sources for the development of the digital curation strategy set forth in this document.
 
 ## Philosophical approach
-Previous data curation experience has produced a philosophical approach to data curation.  This approach is a work-in-progress and is heavily influenced by Tim Peters' [Zen of Python][zen_of_python] (i.e. the first six principles are direct quotations of Peter's work).  The current list of principles includes:
+Previous data curation experience has produced a philosophical approach to data curation.  This approach is inspired by Tim Peters' [Zen of Python][zen_of_python] and it remains a work-in-progress.  The current list of principles includes:
+  1. *Mutual interest*
+  2. *Repeatable is better than ad-hoc*
+  2. *Text files are better than binaries*
+  3. *Structured is better than unstructured*
+  4. *Metadata matters*
 
-1. ''Simple is better than complex''
-2. ''Flat is better than nested''
-3. ''Readability counts''
-4. ''There should be one -- and preferably only one -- obvious way to do it.''
-5. ''If the implementation is hard to explain, it's a bad idea.''
-6. ''If the implementation is easy to explain, it may be a good idea.''
-7. ''Automated is better than manual''
-8. ''Text files are better than binaries''
-9. ''Structured is better than unstructured''
-10. ''Metadata matters''
+*Mutual interest* describes the working relationship between data providers and the data publisher (i.e., NREL).  Both parties in the relationship should understand and accept that they each must play an active role in the digital curation process and, upon it culmination, both parties will benefit from the dataset's publication.
 
-## Objectives
-This page sets forth review specifications for data submitted to the LCA Commons from an external data provider.
+*Repeatable is better than ad-hoc* refers to an ongoing, iterative effort to develop repeatable curation processes.  On the front-end, developing repeatable processes requires more time to develop cohesive processes and to properly document them.  However, this initial effort pays big dividends in the form of shorter curation lifecycles and reduced ambiguity regarding how a given dataset was curated.
 
-The following are the high level objects for these review activities:
-# Verify the dataset is complete wrt openLCA data model (are all the dependencies present in the dataset?)
-# Verify the presence of all required metadata fields
-# Check submission against reference for ID consistency
-# Get the data working in openLCA as it's supposed to
-# Monitoring and documentation of changes made to datasets.*
+*Text files are better than binaries* refers to the inherent advantages with using text files vis-a-vis binary files for data curation and storage.  First, text files are less volatile than binary files and can often still be interpreted in the event of data corruption.  Second, text files are application agnostic whereas binary files often require interpretation from proprietary software.  Finally, the USLCI's chosen version control method, git-based distributed version control, was designed to handle text files and is not able to efficiently track changes in binary files without additional software (e.g., git-lfs).  This latter issue is discussed further in [[Binary files and git repositories]].
+
+3. *Structured is better than unstructured* stems from the opportunity to increase the readability of text file for both humans and machines by adding structure to them.
+
+4. *Metadata matters* refers to the reality that data without context offers little value to the end user.
 
 ## Functional description
-* Scope of the curation workflow: 4 phases
-
-The data submission review specifications will describe the ''what'' and ''how'' for reviewing data submitted to the LCA Commons by an external data provider.  They will set forth what aspects of the submitted data should be reviewed and then prescribe how each part of the review should be operationalized.
+The Digital Curation Workflow is divided into four phases:
+  1. Ingest
+  2. Review
+  3. Publication
+  4. Preservation
 
 ### Ingest
-  * Getting the data into openLCA and having it function correctly requires monitoring of the dataset, and documentation of the changes made.
-  * Receive and archive raw LCI data and supplementary information
-  * Where possible, data are stored in a non-volatile format
+From a functional perspective, Ingest is concerned with receiving and storing data submissions and beginning the audit trail that records changes of the data from initial submission to finished product.  
 
-  Data Ingest is concerned with receiving and storing data submissions.  This
+From a relational perspective, ingest also involves effective communication so that both data providers
 
-  * There is a positive correlation between the breadth of how we receive data and how hard we have to work to validate it.
-
-  How is data received?
-
-  Get the workflow started.
-  Create an audit trail.
+data providers are fully informed of
 
 #### Receiving
-  NAL will potentially receive data through multiple channels and in multiple file formats...
+Receiving is concerned with the process for receiving data from external data providers.  The *mutual interest* philosophy implies that both data providers and USLCI administrators have roles to play in the Receiving process.  USLCI administrators must effectively communicate USLCI submission protocols, data quality requirements, and the general publication timeline and the beginning of the curation process.  **It is recommended that USLCI submission protocols, data quality requirements, and the general publication timeline be incorporated into the [[USLCI Submission Guidance]]**  In turn, data providers must use the *USLCI Submission Guidance* to make an informed decision regarding whether-or-not to pursue the publication of their data in the USLCI.  Moreover, submissions to the USLCI must comply with the *USLCI Submission Guidance*.
+
+A cursory survey of previous USLCI data submissions suggests that most submitted data will have been developed in either SimaPro or GaBi LCA modeling software.  This reality leads to an important consideration -- in what format should USLCI administrators accept data submissions?  We set forth two options for dealing with this question:
+  1. Accept data in a short list of data formats which are exportable from the most common LCA software applications.
+  2. Require data providers to submit their data as an export (e.g., json-ld format) from openLCA.  
+
+Option 1 is consistent with how data has historically been received for curation and it is probably more convenient for data providers.  However, this option does not permit data providers to supply all required metadata except in the unlikely case where metadata fields match perfectly between the data provider's software application and the openLCA application.  Finally, this option fails to give data providers a clear idea of what their published data will look like on the USLCI website.
+
+Option 2 follows the data ingest model developed by NAL.  This option reduces the curation burden passed on to USLCI data curators, facilitates the submission of all required metadata, and helps data providers understand what their published data will look like on the USLCI website.
+
+This document advocates adopting Option 1 as a short-term (i.e., 6-12 months) ingest strategy and Option 2 for a medium-to-long-term (i.e., > 12 months) ingest strategy.  This tiered approach softens the transition for data providers and gives USLCI administrators opportunities to train data providers in openLCA and in the overall data curation process.
 
 #### Storage
   Data is stored in a Submission Information Package via a manual and/or automated process.
+  * Receive and archive raw LCI data and supplementary information
+  * Where possible, data are stored in a non-volatile format
 
 ### Review
+The following are the high level objects for these review activities:
+  * Verify the dataset is complete wrt openLCA data model (are all the dependencies present in the dataset?)
+  * Verify the presence of all required metadata fields
+  * Check submission against reference for ID consistency
+  * Get the data working in openLCA as it's supposed to
+  * Monitoring and documentation of changes made to datasets.
+
+  * Getting the data into openLCA and having it function correctly requires monitoring of the dataset, and documentation of the changes made.
 
 #### Analysis
 
