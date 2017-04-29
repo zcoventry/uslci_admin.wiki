@@ -5,7 +5,7 @@ One or more text files which collectively form an audit trail tracking changes t
 An individual or organization who submits data to the U.S. Life Cycle Inventory Database
 
 ###### Data Submission
-A discrete event where a data provider transfers one or more files to the USLCI administrator. Data submissions are placed inside Submission Information Packages.
+A discrete event where a data provider transfers one or more files to the USLCI administrator.  A data submission may be binory or non-binary and may contain one or more files and these files may be life cycle inventory databases or supporting information such as technical reports, journal publications, external review certifications, etc.  Data submissions are stored inside Submission Information Packages.
 
 ###### Dataset
 One or more life cycle inventory processes related by a common theme and contained within a single Submission Information Package.
