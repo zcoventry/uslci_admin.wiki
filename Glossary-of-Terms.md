@@ -1,5 +1,5 @@
 ###### Binary file
-*A binary file is any file that contains at least some data that consists of sequences of bits that do not represent plain text* (The Linux Information Project, 2007a).  For a more complete discussion of binary files, see [Binary File Definition][binary_file].
+*"A binary file is any file that contains at least some data that consists of sequences of bits that do not represent plain text,"* (The Linux Information Project, 2007a).  For a more complete discussion of binary files, see [Binary File Definition][binary_file].
 
 ###### Change Log
 One or more text files which collectively form an audit trail tracking changes to a dataset from Ingest to Preservation
@@ -14,7 +14,7 @@ A discrete event where a data provider transfers one or more files to the USLCI 
 One or more life cycle inventory processes related by a common theme and contained within a single Submission Information Package.
 
 ###### Plain Text
-*"Plain text refers to any string (i.e., finite sequence of characters) that consists entirely of printable characters (i.e., human-readable characters) and, optionally, a very few specific types of control characters (e.g., characters indicating a tab or the start of a new line)"* (The Linux Information Project, 2007b).  For a more complete discussion of plain text files, see [Plain Text Definition][plain_text].
+*"Plain text refers to any string (i.e., finite sequence of characters) that consists entirely of printable characters (i.e., human-readable characters) and, optionally, a very few specific types of control characters (e.g., characters indicating a tab or the start of a new line),"* (The Linux Information Project, 2007b).  For a more complete discussion of plain text files, see [Plain Text Definition][plain_text].
 
 ###### Submission Information Package (SIP)
 A directory containing the original files (or links to them) and supporting metadata used to produce a published dataset.  Typical contents of a SIP include original LCI data and metadata submitted by the data provider, a ReadMe file containing metadata about the SIP's contents, and other supporting documentation such as relevant technical reports or journal publications.
