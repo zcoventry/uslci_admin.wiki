@@ -80,16 +80,10 @@ The Digital Curation Workflow is divided into four phases:
   4. Preservation
 
 ### Ingest
-Ingest is concerned with receiving data submissions, storing them in Submission Information Packages, and beginning/maintaining the audit trail which tracks changes to the data from initial submission to finished product.
+Ingest is concerned with receiving [data submissions][data_submission], storing them in [Submission Information Packages][SIP], and beginning/maintaining the [change log][change_log].
 
 #### Receiving
-The first step in the Ingest phase is receiving a data submission from an external data provider.
-
-At present these events are in the form of an email sent by the data provider and received by the USLCI administrator, however this manual process for ingesting data may be automated in the future.
-
-The current USLCI-MS workflow calls for receiving data submissions via email, however this practice may change in the future.
-
-The data submission may encompass one or more files and these files may be either LCI data or LCI metadata including external publications, reports, etc.  Moreover, files may be either text-based or binary as discussed in the [[File Conventions Guide]].
+The first step in the Ingest phase is receiving a [data submission][data_submission] from an [external data provider][data_provider].  At present data submissions arrive in the form of an email sent by the data provider and received by the USLCI administrator, however this manual process for ingesting data may be automated in the future.
 
 For LCI data, previous experience suggests that most submissions will have been developed in either SimaPro or GaBi LCA modeling software.  This observation leads to an important consideration&mdash;in what format(s) should USLCI administrators accept LCI data submissions?  To answer this question we suggest a short-term and long-term strategy.
 
@@ -521,7 +515,11 @@ Three classes of validation tests:
 
 ## Links
 This section contains the URLs for the linked text in this page. These URLs are intentionally not rendered when this page is viewed as HTML.  To see the URLs, view this page as a text file or [Markdown][markdown] file.
+[change_log]: https://github.nrel.gov/acarpent/uslci_admin/wiki/Glossary-of-Terms#change-log  
+[data_provider]: https://github.nrel.gov/acarpent/uslci_admin/wiki/Glossary-of-Terms#data-provider  
+[data_submission]:  https://github.nrel.gov/acarpent/uslci_admin/wiki/Glossary-of-Terms#data-submission  
 [markdown]: https://daringfireball.net/projects/markdown/  
+[SIP]: https://github.nrel.gov/acarpent/uslci_admin/wiki/Glossary-of-Terms#submission-information-package-sip  
 [uslci]: https://uslci.lcacommons.gov/uslci/search  
 [uslci-landing]: http://www.nrel.gov/lci/
 [zen_of_python]: https://www.python.org/dev/peps/pep-0020/#id4  
