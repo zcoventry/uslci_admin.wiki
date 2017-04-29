@@ -9,3 +9,11 @@ One or more life cycle inventory processes related by a common theme and contain
 
 ###### Submission Information Package (SIP)
 A directory containing the original files (or links to them) and supporting metadata used to produce a published dataset.  Typical contents of a SIP include original LCI data and metadata submitted by the data provider, a ReadMe file containing metadata about the SIP's contents, and other supporting documentation such as relevant technical reports or journal publications.
+
+###### [U.S. Life Cycle Inventory Datatabase (USLCI)][uslci]
+A life cycle inventory (LCI) database developed and maintained by the National Renewable Energy Laboratory.  The USLCI contains over 1000 critically reviewed, open-source life LCI datasets focused on industrial processes in North America.
+
+## Links
+This section contains the URLs for the linked text in this page. These URLs are intentionally not rendered when this page is viewed as HTML.  To see the URLs, view this page as a text file or [Markdown][markdown] file.
+[markdown]: https://daringfireball.net/projects/markdown/  
+[uslci]: https://uslci.lcacommons.gov/uslci/search   
