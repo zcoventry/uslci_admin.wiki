@@ -1,3 +1,6 @@
+###### Change Log
+One or more text files which collectively form an audit trail tracking changes to a dataset from Ingest to Preservation
+
 ###### Data Provider
 An individual or organization who submits data to the U.S. Life Cycle Inventory Database
 
