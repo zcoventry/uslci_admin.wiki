@@ -1,28 +1,28 @@
-*Digital curation involves maintaining, preserving and adding value to digital research data throughout its lifecycle.<br><br>The active management of research data reduces threats to their long-term research value and mitigates the risk of digital obsolescence. Meanwhile, curated data in trusted digital repositories may be shared among the wider UK research community.<br><br>As well as reducing duplication of effort in research data creation, curation enhances the long-term value of existing data by making it available for further high quality research (Digital Curation Centre 2017).*
+*Digital curation involves maintaining, preserving and adding value to digital research data throughout its lifecycle.  The active management of research data reduces threats to their long-term research value and mitigates the risk of digital obsolescence. Meanwhile, curated data in trusted digital repositories may be shared among the wider...research community.  As well as reducing duplication of effort in research data creation, curation enhances the long-term value of existing data by making it available for further high quality research (Digital Curation Centre, 2017).*
 
 ---
 
-The USLCI-MS Digital Curation Workflow is concerned with publishing and preserving life cycle inventory (LCI) data submitted to the [U.S. Life Cycle Inventory Datatabase (USLCI)][uslci].  This document summarizes preceeding curation projects which inform the current workflow.  It then sets forth the high-level objectives of the Curation Workflow and then provides a detailed functional description of the workflow in its current state.  Finally, it suggests challenges and priorities for the Curation Workflow's ongoing development.
+This page describes the background and current structure of the USLCI-MS Digital Curation Workflow.  The workflow is concerned with curating life cycle inventory (LCI) data submitted to the [U.S. Life Cycle Inventory Datatabase (USLCI)][uslci].  The workflow presented in this page should be viewed as the current state-of-practice for managing data submitted to the USLCI.  The USLCI-MS Digital Curation Workflow will continue to evolve as new data management best practices are developed within the field of environmental life cycle assessment (LCA).
+
+The page begins with a *Background* section which lists common challenges encountered when currating LCI data and also synopsizes two preceeding NREL project which achieved measured success in overcoming some of the curation challenges.  The page then describes the *Digital Curation Workflow*.  Finally, the page discusses *ongoing challenges and future priorities* for the Digital Curation Workflow's development.
 
 ## Background
-The field of environmental life cycle assessment (LCA) is a relatively young science whose standards for data development and publication remain in flux.  This has fostered heterogeneity among the data formats and database schemas used by LCA software.  This heterogeneity creates challenges for both LCA practitioners and LCI data publishers.  Data publishers are presented with the broach challenge of accomodating the needs of both data providers and data users.  Both groups are interested in minimizing the transactions costs associated with publishing or acquiring data, respectively.  
-
-At a more granular level, a sample of challenges regularly encountered by data publishers includes:
+The field of environmental life cycle assessment (LCA) is a relatively young science whose standards for data development and publication remain in flux.  This has fostered heterogeneity among the data formats and database schemas used by LCA software.  This heterogeneity creates challenges for both LCA practitioners and LCI data publishers.  Data publishers are presented with the broad challenge of accomodating the needs of both data providers and data consumers.  At a more granular level, a sample of challenges regularly encountered by data publishers includes:
 * Ingesting data from different LCA software applications
 * Wrangling inconsistent data and metadata standards into a cohesive data model
 * Maintaining proper linkages between discrete data elements
-* Protecting data integrity through a formal review process
+* Protecting data quality through a formal review process
 * Publishing the data in a format that can be used in multiple software applications
 * Maintaining an audit trail of changes to the data over time
 * Preserving the data in a non-volatile format
 
-One response to the above challenges has been the formation of an "informal ad hoc working group on LCA data interoperability to focus on enabling data interchange," (Carpenter et al., 2016).  Constituents of this working group have undertaken a series of projects which addressed one or more of the above challenges.  A brief discussion of some of projects most relevant to the USLCI-MS' Digital Curation Workflow is presented below.
+One response to the above challenges has been the formation of an "informal, ad hoc working group on LCA data interoperability to focus on enabling data interchange," (Carpenter et al., 2016).  Constituents of this working group have undertaken a series of projects which addressed one or more of the above challenges.  A brief discussion of some of projects most relevant to the USLCI-MS' Digital Curation Workflow is presented below.
 
 ### NETL coal data curation
 >Note: The contents of this section synopsize previous work from:
+* NETL Coal Life Cycle Inventory: Project Update (7/16/2014) (Coventry, Jones, & Cooney, 2014)
 * Coal Database Conversion: Final Comments (Jones, 2014)
 * NETL Coal Life Cycle Inventory openLCA Database: A Plan for Moving Forward (Coventry, 2015)
-* NETL Coal Life Cycle Inventory: Project Update (7/16/2014) (Coventry, Jones, & Cooney, 2014)
 
 The objective of the NETL coal data curation project was a collaborative effort between the National Agricultural Library (NAL), the National Energy Technology Laboratory (NETL), and the National Renewable Energy Laboratory (NREL).  The project's objective was to publish an open source version of NETL's existing coal LCI database.  In particular, the open source version was intended to be machine readable and paired with robust metadata.
 
@@ -50,25 +50,29 @@ Zac's curation efforts spanned four different curation iterations (Table XX) whi
 
 The curation process was formally documented in the University of Arkansas Swine Project Report (Coventry, Kahn, & Arbuckle, 2017b) and in a supplementary document, the Dangling Flow Replacement Workflow (Coventry, Kahn, & Arbuckle, 2017a).  These documents were key sources for the development of the digital curation strategy set forth in this document.
 
-## Philosophical approach
-Previous data curation experience has produced a philosophical approach to data curation.  This approach is inspired by Tim Peters' [Zen of Python][zen_of_python] and it remains a work-in-progress.  The current list of principles includes:
+## Guiding principles
+Previous data curation experience has generated a list of principles which guide the digital curation process.  These principles are inspired by Tim Peters' [Zen of Python][zen_of_python] and they remain a work-in-progress.  The current list of principles includes:
   1. *Mutual interest*
-  2. *Repeatable is better than ad-hoc*
-  2. *Text files are better than binaries*
-  3. *Structured is better than unstructured*
-  4. *Metadata matters*
+  2. *Preserve endpoints, log intermediate steps*
+  3. *Repeatable is better than ad-hoc*
+  4. *Text files are better than binaries*
+  5. *Structured is better than unstructured*
+  6. *Metadata matters*
 
 *Mutual interest* describes the working relationship between data providers and the data publisher (i.e., NREL).  Both parties in the relationship should understand and accept that they each must play an active role in the digital curation process and, upon it culmination, both parties will benefit from the dataset's publication.
 
-*Repeatable is better than ad-hoc* refers to an ongoing, iterative effort to develop repeatable curation processes.  On the front-end, developing repeatable processes requires more time to develop cohesive processes and to properly document them.  However, this initial effort pays big dividends in the form of shorter curation lifecycles and reduced ambiguity regarding how a given dataset was curated.
+*Preserve endpoints, log intermediate steps* is a principle for fostering reproducability while acknowleding practical limitations how much data can be set archived.  By *preserve endpoints* we refer to archiving copies of the original and published data and supporting metadata.  By *log intermediate steps* we mean keeping notes to document how the original data and metadata was transformed into a published product.  The idea behind this principle is that by preserving the beginning and end points and logging the intermediate steps it it reasonable to expect that a published dataset could be recreated from the original by an experienced data curator in a reasonable amount of time.
+
+*Repeatable is better than ad-hoc* refers to an ongoing, iterative effort to develop repeatable curation processes.  Developing repeatable processes requires more up-front investment in the form of
+On the front-end, developing repeatable processes requires more time to develop cohesive processes and to properly document them.  However, this initial effort pays big dividends in the form of shorter curation lifecycles and reduced ambiguity regarding how a given dataset was curated.
 
 *Text files are better than binaries* refers to the inherent advantages with using text files vis-a-vis binary files for data curation and storage.  First, text files are less volatile than binary files and can often still be interpreted in the event of data corruption.  Second, text files are application agnostic whereas binary files often require interpretation from proprietary software.  Finally, the USLCI's chosen version control method, git-based distributed version control, was designed to handle text files and is not able to efficiently track changes in binary files without additional software (e.g., git-lfs).  This latter issue is discussed further in [[Binary files and git repositories]].
 
-3. *Structured is better than unstructured* stems from the opportunity to increase the readability of text file for both humans and machines by adding structure to them.
+*Structured is better than unstructured* stems from the opportunity to increase the human and machine readability of text files by adding structure to them.
 
-4. *Metadata matters* refers to the reality that data without context offers little value to the end user.
+*Metadata matters* refers to the reality that data without context offers little value to the end user.
 
-## Functional description
+## USLCI-MS Digital Curation Workflow
 The Digital Curation Workflow is divided into four phases:
   1. Ingest
   2. Review
@@ -76,26 +80,63 @@ The Digital Curation Workflow is divided into four phases:
   4. Preservation
 
 ### Ingest
-From a functional perspective, Ingest is concerned with receiving and storing data submissions and beginning the audit trail that records changes of the data from initial submission to finished product.  
-
-From a relational perspective, ingest also involves effective communication so that both data providers
-
-data providers are fully informed of
+Ingest is concerned with receiving data submissions, storing them in Submission Information Packages, and beginning/maintaining the audit trail which tracks changes to the data from initial submission to finished product.
 
 #### Receiving
-Receiving is concerned with the process for receiving data from external data providers.  The *mutual interest* philosophy implies that both data providers and USLCI administrators have roles to play in the Receiving process.  USLCI administrators must effectively communicate USLCI submission protocols, data quality requirements, and the general publication timeline and the beginning of the curation process.  **It is recommended that USLCI submission protocols, data quality requirements, and the general publication timeline be incorporated into the [[USLCI Submission Guidance]]**  In turn, data providers must use the *USLCI Submission Guidance* to make an informed decision regarding whether-or-not to pursue the publication of their data in the USLCI.  Moreover, submissions to the USLCI must comply with the *USLCI Submission Guidance*.
+The first step in the Ingest phase is receiving a data submission from an external data provider.
 
-A cursory survey of previous USLCI data submissions suggests that most submitted data will have been developed in either SimaPro or GaBi LCA modeling software.  This reality leads to an important consideration -- in what format should USLCI administrators accept data submissions?  We set forth two options for dealing with this question:
-  1. Accept data in a short list of data formats which are exportable from the most common LCA software applications.
-  2. Require data providers to submit their data as an export (e.g., json-ld format) from openLCA.  
+At present these events are in the form of an email sent by the data provider and received by the USLCI administrator, however this manual process for ingesting data may be automated in the future.
 
-Option 1 is consistent with how data has historically been received for curation and it is probably more convenient for data providers.  However, this option does not permit data providers to supply all required metadata except in the unlikely case where metadata fields match perfectly between the data provider's software application and the openLCA application.  Finally, this option fails to give data providers a clear idea of what their published data will look like on the USLCI website.
+The current USLCI-MS workflow calls for receiving data submissions via email, however this practice may change in the future.
 
-Option 2 follows the data ingest model developed by NAL.  This option reduces the curation burden passed on to USLCI data curators, facilitates the submission of all required metadata, and helps data providers understand what their published data will look like on the USLCI website.
+The data submission may encompass one or more files and these files may be either LCI data or LCI metadata including external publications, reports, etc.  Moreover, files may be either text-based or binary as discussed in the [[File Conventions Guide]].
 
-This document advocates adopting Option 1 as a short-term (i.e., 6-12 months) ingest strategy and Option 2 for a medium-to-long-term (i.e., > 12 months) ingest strategy.  This tiered approach softens the transition for data providers and gives USLCI administrators opportunities to train data providers in openLCA and in the overall data curation process.
+For LCI data, previous experience suggests that most submissions will have been developed in either SimaPro or GaBi LCA modeling software.  This observation leads to an important consideration&mdash;in what format(s) should USLCI administrators accept LCI data submissions?  To answer this question we suggest a short-term and long-term strategy.
+
+The short-term (i.e. 6-18 months) strategy has two components:
+  1. Begin communicating the forthcoming transition to the long-term strategy
+  2. Accept data from the most common LCA software applications in a short list of data formats
+
+Regarding communicating the forthcoming transition to the long-term strategy, this approach softens the transition for data providers and gives USLCI administrators sufficient time to train data providers in openLCA and in the USLCI-MS Digital Curation Workflow.
+
+Regarding accepting LCI data from other software, this approach is loosely consistent with how LCI data is currently being accepted for the USLCI and, therefore, probably minimizes chances of frustrating data providers due to an unanticipated change in policy.  The most obvious format that would be accepted is SimaPro CSV since it is non-binary and relatively metadata-rich vis-a-vis other options such as ecoSpold 1.  However, more investigation is necessary before a definitive list of accepted data formats can be solidified.  
+
+Accepting data exported from other LCA software involves two important drawbacks.  The first is that it does not permit data providers to supply all required metadata except in the unlikely case where metadata fields between the data provider's software schema and the openLCA schema match perfectly.  Second, this strategy fails to give data providers a clear idea of what their published data will look like when published on the USLCI website.  Taken together, these two drawbacks equate to an increased curation burden borne by USLCI Data Curators, unnessary back-and-forth communication between the data provider and the data curator, and the potential for disappointment on the part of the data provider at the end of the Digital Curation Workflow if the published data does not look as expected.
+
+The long-term strategy requires data providers to submit their data as an openLCA export in a prescribed data format&mdash;probably json-ld.  This approach mostly eliminates the short-term strategy's drawbacks while also putting more of the curation burden on the data provider.  We believe this tradeoff is acceptable under the principle of *mutual interest*.
+
+Finally, both the short-term and the long-term strategy for receiving data into the USLCI should be discussed in detail within the [[USLCI Submission Guidance]] and also posted on the [USLCI landing page][uslci-landing].
 
 #### Storage
+Upon receiving a data submission, it is the Data Curator's role to incorporate submitted data into a new or existing Submission Information Package (SIP).  The decision on where to place a given data submission depends on the data provider's intent&mdash;did the data provider intend the submission to support a
+
+data's submission's context and is guided the decision tree for incorporating data into SIPS (Figure XX).
+
+
+
+d by
+
+
+
+##### Binary files vs. text files
+
+
+##### The Sumbission Information Package (SIP)
+
+
+
+
+Based on the USLCI-MS' [[File Conventions Guide]], binary files are stored
+
+It should be noted that binary fil
+
+either stored directly
+
+in the Archive Information Package Repository (AIP Repo) as a
+
+.  A SIP contains Table XX provides more detail regarding what belongs in a submission
+
+
   Data is stored in a Submission Information Package via a manual and/or automated process.
   * Receive and archive raw LCI data and supplementary information
   * Where possible, data are stored in a non-volatile format
@@ -472,8 +513,15 @@ Three classes of validation tests:
 * Preservation of raw data and published data in a non-volatile format.
 * Testing to confirm that AIP record is viable
 
+### Ongoing challenges and future priorities
+* Automate data Ingest/Receiving
+* more investigation is necessary before a definitive list of accepted data formats can be solidified.
+
+## References
+
 ## Links
 This section contains the URLs for the linked text in this page. These URLs are intentionally not rendered when this page is viewed as HTML.  To see the URLs, view this page as a text file or [Markdown][markdown] file.
 [markdown]: https://daringfireball.net/projects/markdown/  
 [uslci]: https://uslci.lcacommons.gov/uslci/search  
+[uslci-landing]: http://www.nrel.gov/lci/
 [zen_of_python]: https://www.python.org/dev/peps/pep-0020/#id4  
