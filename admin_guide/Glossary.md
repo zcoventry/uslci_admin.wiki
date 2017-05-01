@@ -31,7 +31,8 @@ Linux Information Project.  2007.  Binary File Definition. http://www.linfo.org/
 Linux Information Project.  2007.  Plain Text Definition. http://www.linfo.org/plain_text.html
 
 ## Links
-This section contains the URLs for the linked text in this page. These URLs are intentionally not rendered when this page is viewed as HTML.  To see the URLs, view this page as a text file or [Markdown][markdown] file.
+This section contains the URLs for the linked text in this page. These URLs are intentionally not rendered when this page is viewed as HTML.  To see the URLs, view this page as a text file or [Markdown][markdown] file.  
+
 [binary_file]: http://www.linfo.org/binary_file.html
 [markdown]: https://daringfireball.net/projects/markdown/  
 [plain_text]: http://www.linfo.org/plain_text.html
