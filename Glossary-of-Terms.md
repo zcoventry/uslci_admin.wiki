@@ -13,6 +13,10 @@ A discrete event where a data provider transfers one or more files to the USLCI 
 ###### Dataset
 One or more life cycle inventory processes related by a common theme and contained within a single Submission Information Package.
 
+###### Life Cycle Assessment
+
+###### Life Cycle Inventory (LCI)
+
 ###### Plain Text
 *"Plain text refers to any string (i.e., finite sequence of characters) that consists entirely of printable characters (i.e., human-readable characters) and, optionally, a very few specific types of control characters (e.g., characters indicating a tab or the start of a new line),"* (The Linux Information Project, 2007b).  For a more complete discussion of plain text files, see [Plain Text Definition][plain_text].
 
