@@ -24,14 +24,16 @@
 ### Deliverable 2: USLCI / Federal LCA Data Commons Management Document - FINAL
 * Request to delay until 5/3
 
-###
+### 5/4 Meeting with Peter and Ezra
+* Request to delay until 5/5 so that all parties have time to review the documents
+* Other agenda item: USLCI workflow: Review -> Staging -> Publication
 
 ### Access to USLCI-MS repos for NAL and LAC Supervisor
 * Option 1: Put USLCI-MS content on personal (open) GitHub page
 * Option 2: Get PA and EK access to NREL GitHub account
   * Timeline concern
 
-### Meeting with Jon Weers
+### 5/2 Meeting with Jon Weers
 * May I reschedule this meeting?
 * Do you want to attend?
 
@@ -41,21 +43,11 @@
 
 ## Task 4.3 Provide data review for life cycle inventory datasets submitted to the USLCI
 
-### Kodak Data update
-* Data stored in AIP
-* Ongoing issues with transitions: Review --> Staging --> Production
-  * Significant time *sink*
-  * Much of this is out of our hands and ZC does not expect a fast resolution
-
 ### IMA Data update
-* Received updates from Drew last week
-* Will push info back to Drew next week
+* Will push info back to Drew late this week
 
 ## Task 4.4 Develop LCA Commons Coordination Report
 No activity
-
-## Misc.
-* PTO: 5 days sometime between 6/19 - 6/30
 
 ## Links
 This section holds the URLs for the linked text in this page.  To see the URLs, view this page as a text file.
