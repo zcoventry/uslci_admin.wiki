@@ -5,6 +5,7 @@ The USLCI-MS' primary objectives are to:
   * Aligns the USLCI's curation practices with those of the Federal LCA Commons
 
 ## Links
-This section contains the URLs for the linked text in this page. These URLs are intentionally not rendered when this page is viewed as HTML.  To see the URLs, view this page as a text file or [Markdown][markdown] file.
+This section contains the URLs for the linked text in this page. These URLs are intentionally not rendered when this page is viewed as HTML.  To see the URLs, view this page as a text file or [Markdown][markdown] file.  
+
 [uslci_landing]: [http://www.nrel.gov/lci/]
 [markdown]: https://daringfireball.net/projects/markdown/  
