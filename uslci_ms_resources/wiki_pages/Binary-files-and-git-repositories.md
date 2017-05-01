@@ -152,7 +152,8 @@ Since git-lfs is not a viable option, Zac Coventry developed a binary file manag
 It is difficult to remove binary files from a repo once they have been committed ([Winslow 2013][winslow]).  However, Zac has sucessfully removed binary files and their version histories using the [BFG Repo Cleaner][bfg].
 
 ## Links
-This section contains the URLs for the linked text in this page. These URLs are intentionally not rendered when this page is viewed as HTML.  To see the URLs, view this page as a text file or [Markdown][markdown] file.
+This section contains the URLs for the linked text in this page. These URLs are intentionally not rendered when this page is viewed as HTML.  To see the URLs, view this page as a text file or [Markdown][markdown] file.  
+
 [annex]: https://git-annex.branchable.com/
 [annex_remote]: http://git-annex.branchable.com/special_remotes/
 [aura]: https://developer.lsst.io/v/DM-7919/tools/git_lfs.html#using-git-large-file-storage-lfs-for-data-repositories
