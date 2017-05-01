@@ -34,14 +34,15 @@ The [Data Review Repo][review] serves as a temporary work space used by the data
 The [USLCI Version Repo][uslci_version] contains openLCA formatted (i.e., *.zolca) versions of previos published versions of the USLCI as well as the current published version.  This repo is intended to foster convenience in the sense that USLCI Administrators and data curators can go here to retrieve a particular instance of the published USLCI.  However, this repo should not be viewed as archival quality storage since the data is stored in a binary format.  The authoratative version of any given dataset and the USLCI as is contained in the AIP Repo.
 
 ## Links
-This section contains the URLs for the linked text in this page. These URLs are intentionally not rendered when this page is viewed as HTML.  To see the URLs, view this page as a text file or [Markdown][markdown] file.
+This section contains the URLs for the linked text in this page. These URLs are intentionally not rendered when this page is viewed as HTML.  To see the URLs, view this page as a text file or [Markdown][markdown] file.  
+
 [admin]: https://github.nrel.gov/acarpent/uslci_mgmt  
 [admin_binaries]: https://app.box.com/s/ybgv1wzf6ac8d2kmfpwhzvddsbv63wvo
 [aip]: https://github.nrel.gov/acarpent/uslci_aip  
 [aip_binaries]: https://app.box.com/s/kc508zu7t754fmd26wc8vmlr6adz197u  
 [bad_link]: https://github.nrel.gov/acarpent/uslci_mgmt/wiki/Bad-link  
-[binary_tree]: https://github.nrel.gov/acarpent/uslci_mgmt/blob/master/images/misc/binary_files_lr.png  
-[binary_tree_link]: https://github.nrel.gov/acarpent/uslci_mgmt/blob/master/images/misc/binary_files_lr.png  
+[binary_tree]: https://github.com/zcoventry/uslci_admin/blob/master/images/misc/binary_files_lr.png
+[binary_tree_link]: https://github.com/zcoventry/uslci_admin/blob/master/images/misc/binary_files_lr.png  
 [logo]: https://github.nrel.gov/acarpent/uslci_mgmt/blob/master/images/icons/nrel_logo.png  
 [markdown]: https://daringfireball.net/projects/markdown/  
 [option1]:  https://github.nrel.gov/acarpent/uslci_mgmt/wiki/Binary-files-and-git-repositories#option-1-keep-binary-files-outside-of-the-repository  
