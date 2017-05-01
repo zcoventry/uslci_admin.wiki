@@ -13,7 +13,7 @@ A discrete event where a data provider transfers one or more files to the USLCI 
 ###### Dataset
 One or more life cycle inventory processes related by a common theme and contained within a single Submission Information Package.
 
-###### Life Cycle Assessment
+###### Environmental Life Cycle Assessment (LCA)
 
 ###### Life Cycle Inventory (LCI)
 
