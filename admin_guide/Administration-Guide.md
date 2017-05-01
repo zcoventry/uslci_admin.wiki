@@ -10,7 +10,8 @@ The [[Digital Curation Workflow]] describes how [LCI][lci] data submitted to the
 All of the pages referenced above are a work-in-progress.  They reflect the USLCI-MS' current state-of-practice and should be expected to evolve with the advancement of data curation best practices within the field of [environmental life cycle assessment][lca].
 
 ## Links
-This section contains the URLs for the linked text in this page. These URLs are intentionally not rendered when this page is viewed as HTML.  To see the URLs, view this page as a text file or [Markdown][markdown] file.
+This section contains the URLs for the linked text in this page. These URLs are intentionally not rendered when this page is viewed as HTML.  To see the URLs, view this page as a text file or [Markdown][markdown] file.  
+
 [lci]: https://github.nrel.gov/acarpent/uslci_admin/wiki/Glossary-of-Terms#life-cycle-inventory-lci  
 [lca]: https://github.nrel.gov/acarpent/uslci_admin/wiki/Glossary-of-Terms#environmental-life-cycle-assessment-lca  
 [markdown]: https://daringfireball.net/projects/markdown/  
